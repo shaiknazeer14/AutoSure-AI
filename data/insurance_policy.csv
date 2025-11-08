@@ -1,0 +1,21 @@
+Policy_ID,Company,Coverage_Type,Coverage_Percentage,Deductible,Severity_Multiplier_Min,Severity_Multiplier_Max,Country
+IN001,HDFC Ergo,Comprehensive,0.85,5000,1.5,2.0,India
+IN002,ICICI Lombard,Comprehensive,0.9,7000,2.0,3.0,India
+IN003,Bajaj Allianz,Third-Party,0.7,3000,1.0,1.5,India
+IN004,Tata AIG,Comprehensive,0.88,6000,2.0,3.5,India
+IN005,Reliance General,Zero Depreciation,0.95,4000,3.0,4.5,India
+IN006,New India Assurance,Comprehensive,0.8,5000,1.5,2.5,India
+IN007,Oriental Insurance,Third-Party,0.75,3500,1.0,1.8,India
+IN008,SBI General,Comprehensive,0.92,6500,2.5,3.5,India
+IN009,Go Digit,Zero Depreciation,0.96,4000,3.5,4.8,India
+IN010,United India,Comprehensive,0.83,5500,1.5,2.5,India
+US001,StateFarm,Full Coverage,0.95,100,2.5,4.0,USA
+US002,Geico,Comprehensive,0.9,150,2.0,3.5,USA
+US003,Progressive,Collision Coverage,0.88,120,2.0,3.0,USA
+UK001,Aviva,Comprehensive,0.88,150,1.5,2.8,UK
+UK002,Direct Line,Third-Party,0.75,200,1.2,2.0,UK
+UK003,Admiral,Full Coverage,0.92,180,2.5,3.8,UK
+DE001,Allianz,Comprehensive,0.9,200,2.0,3.0,Germany
+DE002,HUK-Coburg,Third-Party,0.8,180,1.5,2.5,Germany
+JP001,Tokio Marine,Comprehensive,0.87,150,1.8,2.6,Japan
+JP002,Sompo Japan,Full Coverage,0.93,120,2.3,3.4,Japan

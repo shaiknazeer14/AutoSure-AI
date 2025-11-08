@@ -1,0 +1,1151 @@
+car_id,make,model,variant,year,country,fuel_type,body_type,transmission,engine_cc,avg_price_inr,avg_price_usd,currency
+1,Maruti,Celerio,XM,2017,India,Electric,Truck,Automatic,2125,2843758,34679.98,INR
+2,Maruti,WagonR,ZXi,2018,India,Diesel,Hatchback,Automatic,1331,3091677,37703.38,INR
+3,Maruti,Dzire,Signature,2018,India,Petrol,Truck,Manual,2383,1108628,13519.85,INR
+4,Maruti,Swift,Premium,2021,India,Electric,Sedan,Automatic,2338,723354,8821.39,INR
+5,Maruti,Celerio,Signature,2022,India,Petrol,SUV,Manual,3377,6023524,73457.61,INR
+6,Maruti,Fronx,Sportz,2021,India,Diesel,Sedan,Manual,3401,6641514,80994.07,INR
+7,Maruti,Dzire,Base,2017,India,Petrol,Coupe,Automatic,3282,5003982,61024.17,INR
+8,Maruti,Ertiga,GT,2018,India,Electric,Truck,CVT,3991,1579431,19261.35,INR
+9,Maruti,Ertiga,GT,2020,India,Hybrid,Truck,CVT,2565,5039372,61455.76,INR
+10,Maruti,Dzire,Premium,2016,India,Hybrid,Sedan,Automatic,2771,5343797,65168.26,INR
+11,Maruti,Ertiga,ZXi,2018,India,Petrol,Sedan,Automatic,2582,7757581,94604.65,INR
+12,Maruti,WagonR,GT,2016,India,Electric,SUV,Manual,1645,4554237,55539.48,INR
+13,Maruti,WagonR,Premium,2022,India,Diesel,Sedan,Automatic,2266,5217606,63629.34,INR
+14,Maruti,Fronx,GT,2020,India,Hybrid,Coupe,Automatic,3386,5561104,67818.34,INR
+15,Maruti,Fronx,GT,2020,India,Electric,Coupe,CVT,1458,6160851,75132.33,INR
+16,Maruti,Ertiga,GT,2020,India,Hybrid,Truck,Automatic,2538,2656418,32395.34,INR
+17,Maruti,Ertiga,Base,2021,India,Electric,Truck,Manual,3179,7100392,86590.15,INR
+18,Maruti,Celerio,Signature,2022,India,Electric,Coupe,Automatic,1893,1165920,14218.54,INR
+19,Maruti,Baleno,XM,2023,India,Electric,Truck,Manual,2791,6584368,80297.17,INR
+20,Maruti,Baleno,XM,2019,India,Hybrid,Truck,Automatic,2466,6471138,78916.32,INR
+21,Maruti,Fronx,XM,2016,India,Electric,Coupe,Automatic,2716,7070211,86222.09,INR
+22,Maruti,Grand Vitara,Sportz,2023,India,Hybrid,Coupe,CVT,1345,7829554,95482.37,INR
+23,Maruti,Dzire,GT,2022,India,Diesel,Hatchback,Automatic,3626,3432928,41864.98,INR
+24,Maruti,Celerio,ZXi,2023,India,Electric,Hatchback,CVT,1261,1476134,18001.63,INR
+25,Maruti,Dzire,Base,2020,India,Petrol,Coupe,Automatic,3919,1125575,13726.52,INR
+26,Maruti,Grand Vitara,Signature,2016,India,Diesel,Hatchback,Automatic,3343,2699983,32926.62,INR
+27,Maruti,WagonR,Premium,2021,India,Petrol,Hatchback,Automatic,2748,1350242,16466.37,INR
+28,Maruti,Swift,GT,2024,India,Diesel,SUV,CVT,3240,5833349,71138.4,INR
+29,Maruti,Grand Vitara,Base,2021,India,Electric,SUV,Automatic,3060,6846134,83489.44,INR
+30,Maruti,Fronx,GT,2021,India,Diesel,Sedan,Automatic,3811,4302595,52470.67,INR
+31,Maruti,Swift,GT,2018,India,Petrol,SUV,CVT,2205,2745836,33485.8,INR
+32,Maruti,Baleno,XM,2023,India,Electric,Coupe,Automatic,2218,4850031,59146.72,INR
+33,Maruti,WagonR,Sportz,2023,India,Petrol,Truck,Automatic,2006,2567100,31306.1,INR
+34,Maruti,Fronx,Sportz,2016,India,Diesel,Truck,Automatic,3419,5577877,68022.89,INR
+35,Maruti,Dzire,Signature,2024,India,Petrol,Truck,Automatic,3525,5598444,68273.71,INR
+36,Maruti,Baleno,Sportz,2015,India,Hybrid,SUV,CVT,3211,2934804,35790.29,INR
+37,Maruti,Swift,Premium,2017,India,Diesel,Coupe,Automatic,2317,6131602,74775.63,INR
+38,Maruti,Grand Vitara,Premium,2017,India,Hybrid,Truck,CVT,2942,1146992,13987.71,INR
+39,Maruti,Baleno,Base,2020,India,Hybrid,Truck,Automatic,2465,4333491,52847.45,INR
+40,Maruti,Baleno,Sportz,2022,India,Hybrid,Sedan,Automatic,3797,7101269,86600.84,INR
+41,Maruti,Celerio,Sportz,2016,India,Electric,Coupe,Automatic,1979,7472763,91131.26,INR
+42,Maruti,WagonR,Base,2019,India,Petrol,Sedan,Manual,2272,7666020,93488.05,INR
+43,Maruti,Baleno,ZXi,2021,India,Electric,Truck,CVT,2187,6444066,78586.17,INR
+44,Maruti,Celerio,ZXi,2017,India,Hybrid,Hatchback,Manual,2623,2116194,25807.24,INR
+45,Maruti,Baleno,XM,2022,India,Diesel,Sedan,Manual,3936,1336840,16302.93,INR
+46,Maruti,Celerio,Signature,2018,India,Electric,Hatchback,Manual,2036,7853407,95773.26,INR
+47,Maruti,Ertiga,ZXi,2017,India,Electric,Sedan,Manual,1000,4305934,52511.39,INR
+48,Maruti,Dzire,Signature,2017,India,Diesel,Hatchback,Manual,2983,3515741,42874.89,INR
+49,Maruti,Dzire,Sportz,2019,India,Petrol,SUV,Automatic,2454,7832019,95512.43,INR
+50,Maruti,Fronx,Signature,2016,India,Electric,SUV,CVT,3137,2534490,30908.41,INR
+51,Hyundai,Alcazar,XM,2020,India,Hybrid,SUV,CVT,1780,1667163,20331.26,INR
+52,Hyundai,Alcazar,Base,2024,India,Hybrid,SUV,Automatic,3437,7315518,89213.63,INR
+53,Hyundai,Venue,Premium,2022,India,Hybrid,Sedan,CVT,1056,797715,9728.23,INR
+54,Hyundai,Aura,Base,2019,India,Petrol,SUV,Automatic,2675,6503206,79307.39,INR
+55,Hyundai,Venue,GT,2016,India,Hybrid,Sedan,CVT,1920,2750610,33544.02,INR
+56,Hyundai,Verna,Base,2022,India,Diesel,SUV,Manual,2505,4986368,60809.37,INR
+57,Hyundai,Venue,Signature,2015,India,Electric,Hatchback,CVT,3078,4108764,50106.88,INR
+58,Hyundai,Venue,Sportz,2021,India,Electric,Sedan,Automatic,3734,1583222,19307.59,INR
+59,Hyundai,i20,XM,2017,India,Petrol,Coupe,CVT,2832,4256823,51912.48,INR
+60,Hyundai,Alcazar,Base,2020,India,Hybrid,Hatchback,CVT,3552,4774564,58226.39,INR
+61,Hyundai,Venue,Sportz,2019,India,Petrol,Truck,Manual,1402,7617332,92894.29,INR
+62,Hyundai,Alcazar,Sportz,2016,India,Diesel,Truck,CVT,1634,3707898,45218.27,INR
+63,Hyundai,Creta,Sportz,2021,India,Diesel,Sedan,Automatic,1246,597005,7280.55,INR
+64,Hyundai,i20,Base,2020,India,Hybrid,Sedan,Automatic,3381,946669,11544.74,INR
+65,Hyundai,Venue,Premium,2019,India,Electric,Sedan,CVT,3020,6790059,82805.6,INR
+66,Hyundai,Alcazar,Signature,2018,India,Hybrid,Coupe,CVT,2495,2245421,27383.18,INR
+67,Hyundai,Aura,GT,2016,India,Hybrid,Truck,Automatic,1331,4933290,60162.07,INR
+68,Hyundai,Verna,Premium,2019,India,Hybrid,Sedan,Automatic,3623,2223718,27118.51,INR
+69,Hyundai,i20,Base,2021,India,Hybrid,SUV,Automatic,3735,3693682,45044.9,INR
+70,Hyundai,i20,Signature,2020,India,Hybrid,SUV,Automatic,1645,2926869,35693.52,INR
+71,Hyundai,Verna,Signature,2022,India,Petrol,SUV,CVT,3806,3390334,41345.54,INR
+72,Hyundai,Alcazar,XM,2021,India,Hybrid,Sedan,Manual,3656,7454979,90914.38,INR
+73,Hyundai,Alcazar,ZXi,2019,India,Electric,Sedan,Manual,3523,1157138,14111.44,INR
+74,Hyundai,Aura,Premium,2020,India,Diesel,SUV,CVT,3288,7014918,85547.78,INR
+75,Hyundai,Aura,ZXi,2019,India,Hybrid,Hatchback,CVT,2246,3051629,37214.99,INR
+76,Hyundai,Creta,Base,2020,India,Electric,SUV,Automatic,1484,2247846,27412.76,INR
+77,Hyundai,Creta,Signature,2016,India,Hybrid,Hatchback,CVT,3986,2670362,32565.39,INR
+78,Hyundai,Verna,Signature,2020,India,Petrol,SUV,Automatic,3617,5925327,72260.09,INR
+79,Hyundai,i20,XM,2015,India,Electric,Hatchback,Manual,3933,6812761,83082.45,INR
+80,Hyundai,Venue,GT,2020,India,Petrol,Coupe,Automatic,2062,4671393,56968.21,INR
+81,Hyundai,Alcazar,Signature,2019,India,Electric,Truck,Manual,2333,1635282,19942.46,INR
+82,Hyundai,Verna,Base,2016,India,Electric,Coupe,Manual,2821,7679553,93653.09,INR
+83,Hyundai,Aura,Premium,2021,India,Petrol,Sedan,CVT,1340,3796511,46298.91,INR
+84,Hyundai,i20,Sportz,2024,India,Petrol,SUV,Manual,1914,5229997,63780.45,INR
+85,Hyundai,Aura,GT,2016,India,Petrol,Hatchback,Automatic,2744,3602623,43934.43,INR
+86,Hyundai,Aura,Premium,2015,India,Diesel,Hatchback,CVT,2061,2932508,35762.29,INR
+87,Hyundai,Venue,Sportz,2018,India,Electric,SUV,Manual,2571,876664,10691.02,INR
+88,Hyundai,Alcazar,GT,2018,India,Petrol,Coupe,CVT,1868,2515253,30673.82,INR
+89,Hyundai,Venue,Signature,2018,India,Hybrid,SUV,Automatic,2665,4583402,55895.15,INR
+90,Hyundai,Aura,Signature,2021,India,Electric,Coupe,CVT,3791,3428196,41807.27,INR
+91,Hyundai,Venue,Base,2015,India,Petrol,Hatchback,Manual,2775,7105887,86657.16,INR
+92,Hyundai,Verna,XM,2023,India,Electric,Hatchback,Manual,2539,2406195,29343.84,INR
+93,Hyundai,i20,Premium,2023,India,Electric,Coupe,CVT,2892,2369927,28901.55,INR
+94,Hyundai,i20,Base,2015,India,Electric,Hatchback,Manual,1460,1800927,21962.52,INR
+95,Hyundai,Venue,Premium,2024,India,Petrol,Hatchback,Manual,2028,1549481,18896.11,INR
+96,Hyundai,Verna,Premium,2018,India,Diesel,Sedan,Manual,3258,7552175,92099.7,INR
+97,Hyundai,Venue,GT,2018,India,Diesel,Sedan,Automatic,3704,1548420,18883.17,INR
+98,Hyundai,Aura,GT,2019,India,Petrol,Coupe,Manual,3507,2471086,30135.2,INR
+99,Hyundai,Verna,Premium,2017,India,Electric,Sedan,CVT,2902,914786,11155.93,INR
+100,Hyundai,Alcazar,Premium,2023,India,Hybrid,Hatchback,Automatic,3631,945385,11529.09,INR
+101,Tata,Safari,Sportz,2021,India,Hybrid,Coupe,CVT,3722,7819216,95356.29,INR
+102,Tata,Tiago,Sportz,2015,India,Electric,Truck,CVT,2344,5971440,72822.44,INR
+103,Tata,Safari,ZXi,2017,India,Petrol,Sedan,CVT,1274,7986504,97396.39,INR
+104,Tata,Nexon,GT,2020,India,Diesel,Coupe,Manual,2519,5154190,62855.98,INR
+105,Tata,Harrier,Base,2022,India,Electric,Coupe,Manual,1666,2826279,34466.82,INR
+106,Tata,Safari,Signature,2023,India,Diesel,Sedan,Manual,2280,7123514,86872.12,INR
+107,Tata,Tiago,Sportz,2018,India,Petrol,Sedan,Automatic,1445,3773825,46022.26,INR
+108,Tata,Safari,Signature,2022,India,Diesel,SUV,Manual,3228,4571934,55755.29,INR
+109,Tata,Nexon,XM,2017,India,Electric,Coupe,Automatic,2514,6968504,84981.76,INR
+110,Tata,Altroz,Sportz,2015,India,Diesel,Hatchback,CVT,2562,2454049,29927.43,INR
+111,Tata,Nexon,XM,2024,India,Petrol,Sedan,CVT,3932,3807765,46436.16,INR
+112,Tata,Harrier,Signature,2022,India,Hybrid,Coupe,CVT,2920,7093293,86503.57,INR
+113,Tata,Nexon,Signature,2018,India,Electric,Hatchback,Manual,1121,5689559,69384.87,INR
+114,Tata,Harrier,Base,2018,India,Electric,Truck,CVT,1283,7558559,92177.55,INR
+115,Tata,Tiago,Base,2024,India,Hybrid,Sedan,Manual,1087,7654246,93344.46,INR
+116,Tata,Punch,Premium,2015,India,Electric,Sedan,CVT,1411,5909420,72066.1,INR
+117,Tata,Altroz,XM,2021,India,Hybrid,SUV,CVT,1509,1439041,17549.28,INR
+118,Tata,Punch,Signature,2016,India,Diesel,Coupe,Automatic,2626,3015600,36775.61,INR
+119,Tata,Harrier,XM,2015,India,Petrol,Hatchback,Manual,1249,3224180,39319.27,INR
+120,Tata,Harrier,Sportz,2015,India,Electric,Sedan,Automatic,1165,7418621,90470.99,INR
+121,Tata,Safari,Signature,2019,India,Hybrid,Sedan,Manual,3526,1732771,21131.35,INR
+122,Tata,Harrier,Sportz,2022,India,Electric,SUV,CVT,1848,6672229,81368.65,INR
+123,Tata,Punch,GT,2021,India,Hybrid,Sedan,Automatic,3599,7353658,89678.76,INR
+124,Tata,Harrier,GT,2016,India,Hybrid,SUV,Manual,2943,4244313,51759.91,INR
+125,Tata,Harrier,Sportz,2022,India,Petrol,SUV,Automatic,3039,1135393,13846.26,INR
+126,Tata,Punch,ZXi,2015,India,Hybrid,Hatchback,CVT,2944,1438525,17542.99,INR
+127,Tata,Nexon,Sportz,2015,India,Electric,Hatchback,Manual,3982,891344,10870.05,INR
+128,Tata,Nexon,Base,2019,India,Electric,Hatchback,CVT,1164,1751219,21356.33,INR
+129,Tata,Safari,ZXi,2019,India,Electric,Sedan,Manual,3363,5849800,71339.02,INR
+130,Tata,Tiago,Base,2022,India,Petrol,Hatchback,Automatic,2387,6825600,83239.02,INR
+131,Tata,Altroz,Premium,2018,India,Diesel,Coupe,Manual,2778,4904199,59807.3,INR
+132,Tata,Punch,Signature,2015,India,Electric,Sedan,Manual,2682,1837086,22403.49,INR
+133,Tata,Tiago,GT,2021,India,Hybrid,SUV,Automatic,3179,2439257,29747.04,INR
+134,Tata,Safari,Base,2023,India,Hybrid,SUV,Manual,2121,6972550,85031.1,INR
+135,Tata,Punch,Sportz,2015,India,Petrol,Truck,Manual,3621,3881963,47341.01,INR
+136,Tata,Safari,Base,2015,India,Diesel,SUV,Automatic,2940,5008385,61077.87,INR
+137,Tata,Altroz,Premium,2024,India,Petrol,Sedan,Manual,1071,4979952,60731.12,INR
+138,Tata,Nexon,Signature,2020,India,Hybrid,Coupe,Automatic,3358,3907295,47649.94,INR
+139,Tata,Tiago,Premium,2020,India,Petrol,Hatchback,Automatic,2086,4469666,54508.12,INR
+140,Tata,Harrier,Signature,2019,India,Petrol,Hatchback,Manual,1665,3793282,46259.54,INR
+141,Tata,Altroz,XM,2020,India,Electric,Truck,Manual,2129,687378,8382.66,INR
+142,Tata,Safari,Sportz,2024,India,Petrol,Hatchback,Automatic,3410,1327169,16184.99,INR
+143,Tata,Tiago,Base,2024,India,Diesel,Hatchback,Manual,2274,5528774,67424.07,INR
+144,Tata,Safari,ZXi,2015,India,Electric,Coupe,Automatic,2449,2024375,24687.5,INR
+145,Tata,Altroz,XM,2024,India,Hybrid,Truck,CVT,3340,6122491,74664.52,INR
+146,Tata,Safari,ZXi,2016,India,Petrol,SUV,CVT,3254,3245850,39583.54,INR
+147,Tata,Nexon,XM,2020,India,Hybrid,Hatchback,Manual,2239,5214847,63595.7,INR
+148,Tata,Harrier,XM,2019,India,Hybrid,Truck,Manual,3834,7224989,88109.62,INR
+149,Tata,Nexon,Sportz,2015,India,Petrol,Hatchback,Manual,1785,4027930,49121.1,INR
+150,Tata,Safari,ZXi,2020,India,Hybrid,Sedan,Automatic,3353,6765300,82503.66,INR
+151,Mahindra,XUV300,Signature,2021,India,Hybrid,SUV,Automatic,3807,566276,6905.8,INR
+152,Mahindra,XUV300,Sportz,2023,India,Petrol,Coupe,Manual,2455,2185900,26657.32,INR
+153,Mahindra,Bolero,Premium,2022,India,Electric,Hatchback,Automatic,3194,3528113,43025.77,INR
+154,Mahindra,Thar,Sportz,2016,India,Petrol,Sedan,Manual,3333,5957143,72648.09,INR
+155,Mahindra,Scorpio,ZXi,2022,India,Petrol,SUV,CVT,1430,5776082,70440.02,INR
+156,Mahindra,XUV300,ZXi,2024,India,Electric,Sedan,CVT,1571,5831467,71115.45,INR
+157,Mahindra,Scorpio,XM,2019,India,Petrol,SUV,Manual,3225,1237637,15093.13,INR
+158,Mahindra,Bolero,Signature,2022,India,Electric,SUV,Automatic,2118,4898366,59736.17,INR
+159,Mahindra,Scorpio,GT,2024,India,Petrol,Coupe,Manual,1552,7216139,88001.7,INR
+160,Mahindra,Bolero,GT,2016,India,Hybrid,Hatchback,Manual,1656,6091544,74287.12,INR
+161,Mahindra,Bolero,ZXi,2022,India,Electric,SUV,Automatic,1205,3286367,40077.65,INR
+162,Mahindra,XUV700,Base,2023,India,Diesel,Truck,CVT,3888,5328163,64977.6,INR
+163,Mahindra,Thar,GT,2024,India,Petrol,Truck,CVT,2895,1346322,16418.56,INR
+164,Mahindra,Scorpio,Sportz,2015,India,Electric,Coupe,Manual,3207,5716286,69710.8,INR
+165,Mahindra,Scorpio,Sportz,2021,India,Petrol,SUV,CVT,3664,4563383,55651.01,INR
+166,Mahindra,XUV700,Sportz,2017,India,Hybrid,Coupe,Automatic,3240,6497669,79239.87,INR
+167,Mahindra,Scorpio,Premium,2020,India,Electric,Truck,Automatic,2012,4405737,53728.5,INR
+168,Mahindra,Bolero,Sportz,2021,India,Petrol,Truck,CVT,2487,5701677,69532.65,INR
+169,Mahindra,XUV700,ZXi,2016,India,Diesel,Coupe,CVT,2718,6860364,83662.98,INR
+170,Mahindra,Bolero,Sportz,2019,India,Petrol,Truck,Manual,3353,6703958,81755.59,INR
+171,Mahindra,Scorpio,GT,2024,India,Electric,SUV,Automatic,3549,3260978,39768.02,INR
+172,Mahindra,XUV300,Sportz,2020,India,Petrol,SUV,Automatic,1550,2947641,35946.84,INR
+173,Mahindra,Bolero,Premium,2018,India,Petrol,Sedan,Manual,1292,1807867,22047.16,INR
+174,Mahindra,XUV300,GT,2015,India,Hybrid,Coupe,Automatic,1081,6195022,75549.05,INR
+175,Mahindra,Scorpio,GT,2022,India,Hybrid,Truck,CVT,3782,7990046,97439.59,INR
+176,Mahindra,Thar,XM,2021,India,Hybrid,SUV,Automatic,1673,2784409,33956.21,INR
+177,Mahindra,Thar,ZXi,2017,India,Electric,Truck,Manual,3389,2100209,25612.3,INR
+178,Mahindra,Scorpio,GT,2017,India,Petrol,Sedan,Manual,2886,1020138,12440.71,INR
+179,Mahindra,Bolero,ZXi,2024,India,Diesel,Truck,Manual,1138,1280715,15618.48,INR
+180,Mahindra,Scorpio,ZXi,2022,India,Electric,Truck,Automatic,3600,3754932,45791.85,INR
+181,Mahindra,Scorpio,ZXi,2018,India,Diesel,SUV,Automatic,3607,4529804,55241.51,INR
+182,Mahindra,XUV700,Sportz,2022,India,Petrol,SUV,CVT,3041,6344326,77369.83,INR
+183,Mahindra,Thar,XM,2018,India,Diesel,Hatchback,CVT,2255,4599593,56092.6,INR
+184,Mahindra,XUV700,Premium,2023,India,Petrol,Coupe,CVT,3703,3340393,40736.5,INR
+185,Mahindra,Thar,Sportz,2019,India,Hybrid,Hatchback,Automatic,3517,2010627,24519.84,INR
+186,Mahindra,Scorpio,Base,2018,India,Petrol,SUV,CVT,3357,6224694,75910.9,INR
+187,Mahindra,XUV700,XM,2020,India,Diesel,Coupe,CVT,3563,5366453,65444.55,INR
+188,Mahindra,Thar,Signature,2020,India,Electric,Hatchback,Manual,2421,5518612,67300.15,INR
+189,Mahindra,XUV300,Premium,2018,India,Diesel,Hatchback,Automatic,1698,5646814,68863.59,INR
+190,Mahindra,Thar,Signature,2015,India,Diesel,Sedan,Automatic,3862,5908460,72054.39,INR
+191,Mahindra,XUV700,GT,2021,India,Petrol,Sedan,CVT,1660,6742272,82222.83,INR
+192,Mahindra,Bolero,ZXi,2015,India,Hybrid,Truck,Manual,2399,5714666,69691.05,INR
+193,Mahindra,Scorpio,Premium,2021,India,Electric,Coupe,Automatic,3727,6551997,79902.4,INR
+194,Mahindra,XUV300,GT,2022,India,Electric,Sedan,CVT,2230,6222887,75888.87,INR
+195,Mahindra,XUV300,GT,2024,India,Hybrid,SUV,CVT,2440,2253999,27487.79,INR
+196,Mahindra,XUV300,Sportz,2019,India,Petrol,Sedan,Manual,3257,4098902,49986.61,INR
+197,Mahindra,XUV700,GT,2018,India,Petrol,SUV,Automatic,3929,1582026,19293.0,INR
+198,Mahindra,XUV300,Base,2024,India,Petrol,Coupe,Manual,2413,3493340,42601.71,INR
+199,Mahindra,XUV700,ZXi,2020,India,Hybrid,Truck,Automatic,1420,928724,11325.9,INR
+200,Mahindra,Bolero,Sportz,2019,India,Petrol,Hatchback,CVT,1594,1536059,18732.43,INR
+201,Toyota,Glanza,Base,2016,India,Diesel,Sedan,Automatic,3032,6530289,79637.67,INR
+202,Toyota,Fortuner,ZXi,2017,India,Hybrid,Sedan,Manual,3042,4288596,52299.95,INR
+203,Toyota,Urban Cruiser,ZXi,2016,India,Hybrid,Sedan,CVT,3428,1301443,15871.26,INR
+204,Toyota,Urban Cruiser,Sportz,2024,India,Electric,Sedan,Manual,1289,3575002,43597.59,INR
+205,Toyota,Fortuner,ZXi,2024,India,Hybrid,Hatchback,Automatic,1716,3802054,46366.51,INR
+206,Toyota,Glanza,Sportz,2023,India,Hybrid,Truck,Manual,1030,4607889,56193.77,INR
+207,Toyota,Fortuner,Base,2018,India,Electric,Truck,Automatic,1502,764853,9327.48,INR
+208,Toyota,Innova,Base,2016,India,Hybrid,SUV,Automatic,3878,4004225,48832.01,INR
+209,Toyota,Camry,Sportz,2022,India,Petrol,Coupe,CVT,1373,2681444,32700.54,INR
+210,Toyota,Innova,ZXi,2023,India,Diesel,SUV,Manual,2892,2124596,25909.71,INR
+211,Toyota,Urban Cruiser,Premium,2019,India,Electric,SUV,CVT,1822,5226361,63736.11,INR
+212,Toyota,Urban Cruiser,ZXi,2017,India,Petrol,Hatchback,CVT,3380,3199217,39014.84,INR
+213,Toyota,Innova,GT,2022,India,Hybrid,SUV,Automatic,2510,4455997,54341.43,INR
+214,Toyota,Glanza,Signature,2018,India,Hybrid,Sedan,Manual,2506,3837258,46795.83,INR
+215,Toyota,Urban Cruiser,GT,2022,India,Electric,Coupe,CVT,2762,3424684,41764.44,INR
+216,Toyota,Camry,XM,2015,India,Hybrid,Truck,CVT,2780,6454270,78710.61,INR
+217,Toyota,Fortuner,XM,2019,India,Electric,Sedan,Automatic,3787,7946206,96904.95,INR
+218,Toyota,Glanza,Premium,2022,India,Petrol,Truck,CVT,2276,6853743,83582.23,INR
+219,Toyota,Innova,XM,2016,India,Hybrid,Hatchback,Automatic,2461,2557703,31191.5,INR
+220,Toyota,Camry,Signature,2016,India,Diesel,Hatchback,Manual,3647,1687384,20577.85,INR
+221,Toyota,Camry,Signature,2023,India,Hybrid,Truck,CVT,3816,7091261,86478.79,INR
+222,Toyota,Glanza,Premium,2022,India,Diesel,SUV,Manual,1763,5499215,67063.6,INR
+223,Toyota,Urban Cruiser,Signature,2017,India,Petrol,Truck,Manual,2017,1843821,22485.62,INR
+224,Toyota,Camry,XM,2022,India,Hybrid,Sedan,Manual,3056,6287842,76681.0,INR
+225,Toyota,Fortuner,Signature,2023,India,Electric,Coupe,Manual,2052,4015807,48973.26,INR
+226,Toyota,Glanza,XM,2018,India,Diesel,Sedan,Automatic,1089,7855087,95793.74,INR
+227,Toyota,Camry,Sportz,2020,India,Diesel,SUV,Manual,3318,4628067,56439.84,INR
+228,Toyota,Urban Cruiser,Sportz,2024,India,Hybrid,SUV,Automatic,3693,2514819,30668.52,INR
+229,Toyota,Innova,Sportz,2017,India,Electric,Hatchback,Manual,2063,7546039,92024.87,INR
+230,Toyota,Urban Cruiser,GT,2018,India,Hybrid,Hatchback,Manual,2612,6089545,74262.74,INR
+231,Toyota,Urban Cruiser,Base,2016,India,Hybrid,Hatchback,CVT,3677,1353770,16509.39,INR
+232,Toyota,Fortuner,Premium,2018,India,Electric,Hatchback,Manual,2124,3271525,39896.65,INR
+233,Toyota,Glanza,Base,2024,India,Hybrid,Sedan,Manual,2474,7946057,96903.13,INR
+234,Toyota,Urban Cruiser,Premium,2024,India,Petrol,Hatchback,CVT,3689,1287714,15703.83,INR
+235,Toyota,Camry,Signature,2017,India,Petrol,Truck,CVT,2313,3378293,41198.7,INR
+236,Toyota,Urban Cruiser,Premium,2023,India,Electric,SUV,Manual,1078,918854,11205.54,INR
+237,Toyota,Urban Cruiser,GT,2023,India,Petrol,SUV,CVT,1598,2473974,30170.41,INR
+238,Toyota,Urban Cruiser,Sportz,2019,India,Hybrid,Coupe,Automatic,2995,5951994,72585.29,INR
+239,Toyota,Urban Cruiser,Sportz,2021,India,Electric,SUV,CVT,1096,1337827,16314.96,INR
+240,Toyota,Fortuner,Base,2023,India,Petrol,Sedan,Automatic,3922,6491921,79169.77,INR
+241,Toyota,Glanza,ZXi,2015,India,Petrol,Truck,Manual,3853,3267412,39846.49,INR
+242,Toyota,Camry,Sportz,2020,India,Hybrid,Hatchback,Automatic,2400,4519653,55117.72,INR
+243,Toyota,Urban Cruiser,ZXi,2020,India,Petrol,Truck,Automatic,2262,1716083,20927.84,INR
+244,Toyota,Innova,ZXi,2018,India,Petrol,SUV,Automatic,1164,5766587,70324.23,INR
+245,Toyota,Camry,Base,2024,India,Hybrid,Hatchback,CVT,3705,6852858,83571.44,INR
+246,Toyota,Urban Cruiser,Signature,2017,India,Diesel,Sedan,CVT,1270,5961360,72699.51,INR
+247,Toyota,Innova,Signature,2019,India,Electric,Sedan,Manual,1380,6996616,85324.59,INR
+248,Toyota,Urban Cruiser,XM,2019,India,Diesel,Hatchback,Manual,1856,7195841,87754.16,INR
+249,Toyota,Glanza,Base,2024,India,Diesel,Truck,Automatic,2057,409743,4996.87,INR
+250,Toyota,Innova,Base,2019,India,Diesel,Sedan,CVT,1224,635635,7751.65,INR
+251,Honda,WRV,Base,2018,India,Petrol,Hatchback,CVT,2087,2926981,35694.89,INR
+252,Honda,City,Sportz,2020,India,Electric,Hatchback,CVT,3334,3337524,40701.51,INR
+253,Honda,Elevate,Base,2018,India,Hybrid,Truck,CVT,2790,6819237,83161.43,INR
+254,Honda,City,Signature,2017,India,Petrol,Sedan,Manual,1646,4640455,56590.91,INR
+255,Honda,Elevate,Base,2018,India,Petrol,Truck,Manual,1484,4512328,55028.39,INR
+256,Honda,Elevate,Signature,2022,India,Electric,Sedan,Manual,2247,2337626,28507.63,INR
+257,Honda,Jazz,Premium,2022,India,Electric,Truck,Manual,2291,3648229,44490.6,INR
+258,Honda,City,Signature,2024,India,Electric,Truck,CVT,2208,4686922,57157.59,INR
+259,Honda,Amaze,Premium,2016,India,Electric,Coupe,Automatic,3524,2791254,34039.68,INR
+260,Honda,Elevate,GT,2015,India,Petrol,SUV,Automatic,1700,1410038,17195.59,INR
+261,Honda,Jazz,Premium,2024,India,Petrol,Truck,Manual,1548,1223682,14922.95,INR
+262,Honda,Jazz,Signature,2017,India,Diesel,Hatchback,CVT,3101,2955271,36039.89,INR
+263,Honda,City,Base,2024,India,Hybrid,Truck,Manual,3781,4404458,53712.9,INR
+264,Honda,Jazz,Premium,2018,India,Hybrid,Hatchback,CVT,1063,3061967,37341.06,INR
+265,Honda,Amaze,ZXi,2019,India,Electric,Hatchback,CVT,3657,7386423,90078.33,INR
+266,Honda,Jazz,Base,2017,India,Petrol,Hatchback,Manual,1015,1400895,17084.09,INR
+267,Honda,Jazz,ZXi,2017,India,Hybrid,Truck,CVT,3386,1413884,17242.49,INR
+268,Honda,City,Signature,2021,India,Electric,Truck,Automatic,2121,6491477,79164.35,INR
+269,Honda,City,Premium,2024,India,Petrol,Truck,Manual,1067,6489626,79141.78,INR
+270,Honda,Amaze,GT,2021,India,Electric,Truck,Manual,3494,1261699,15386.57,INR
+271,Honda,Amaze,Sportz,2022,India,Petrol,Coupe,CVT,2811,2738323,33394.18,INR
+272,Honda,Elevate,Signature,2020,India,Diesel,SUV,CVT,1992,4544300,55418.29,INR
+273,Honda,City,Premium,2015,India,Electric,Truck,Manual,1703,6677187,81429.11,INR
+274,Honda,City,ZXi,2022,India,Electric,Truck,Automatic,3708,3238119,39489.26,INR
+275,Honda,WRV,XM,2024,India,Hybrid,Hatchback,Automatic,1837,4667537,56921.18,INR
+276,Honda,Elevate,XM,2022,India,Diesel,SUV,Manual,2924,2653858,32364.12,INR
+277,Honda,City,Sportz,2017,India,Diesel,SUV,Manual,2892,7738034,94366.27,INR
+278,Honda,City,Signature,2020,India,Diesel,Hatchback,Manual,3448,4855253,59210.4,INR
+279,Honda,WRV,Base,2018,India,Electric,Hatchback,Automatic,1934,7825231,95429.65,INR
+280,Honda,Amaze,XM,2021,India,Hybrid,Truck,Manual,2170,3656779,44594.87,INR
+281,Honda,Elevate,Base,2015,India,Petrol,Truck,CVT,3797,2188556,26689.71,INR
+282,Honda,Jazz,Sportz,2015,India,Hybrid,SUV,Automatic,1629,7878862,96083.68,INR
+283,Honda,Jazz,Signature,2020,India,Diesel,Truck,Automatic,2287,3479284,42430.29,INR
+284,Honda,Elevate,Base,2016,India,Diesel,Hatchback,Automatic,3721,5375510,65555.0,INR
+285,Honda,WRV,Signature,2020,India,Hybrid,Truck,CVT,1152,7537937,91926.06,INR
+286,Honda,Amaze,Signature,2024,India,Petrol,Truck,CVT,1078,7427155,90575.06,INR
+287,Honda,Elevate,Premium,2022,India,Hybrid,SUV,Manual,3449,4706753,57399.43,INR
+288,Honda,Elevate,Signature,2021,India,Electric,Coupe,CVT,2589,1414925,17255.18,INR
+289,Honda,Amaze,Premium,2019,India,Electric,Truck,CVT,1984,1949058,23769.0,INR
+290,Honda,Elevate,ZXi,2021,India,Petrol,SUV,Automatic,3903,7945541,96896.84,INR
+291,Honda,City,ZXi,2021,India,Petrol,Coupe,Manual,3110,1555922,18974.66,INR
+292,Honda,Elevate,Premium,2015,India,Hybrid,Sedan,Automatic,1949,857336,10455.32,INR
+293,Honda,Jazz,XM,2015,India,Hybrid,Hatchback,CVT,3287,2364108,28830.59,INR
+294,Honda,Amaze,ZXi,2023,India,Petrol,Truck,CVT,1498,7468673,91081.38,INR
+295,Honda,Amaze,GT,2021,India,Diesel,SUV,CVT,3834,7621531,92945.5,INR
+296,Honda,Amaze,ZXi,2024,India,Hybrid,Coupe,Automatic,1929,6301086,76842.51,INR
+297,Honda,Elevate,Base,2022,India,Hybrid,Coupe,Manual,3332,7947173,96916.74,INR
+298,Honda,Elevate,Base,2018,India,Hybrid,Truck,CVT,1763,2997591,36555.99,INR
+299,Honda,Amaze,GT,2017,India,Electric,Sedan,CVT,3301,5259397,64138.99,INR
+300,Honda,Jazz,Sportz,2015,India,Diesel,Hatchback,CVT,3412,6476886,78986.41,INR
+301,Kia,EV6,XM,2023,India,Diesel,SUV,Manual,1451,2426050,29585.98,INR
+302,Kia,EV6,Signature,2024,India,Hybrid,Sedan,Automatic,2190,3839537,46823.62,INR
+303,Kia,Sonet,ZXi,2020,India,Electric,SUV,CVT,3199,2091302,25503.68,INR
+304,Kia,Seltos,GT,2022,India,Electric,Sedan,Automatic,3037,4414533,53835.77,INR
+305,Kia,Sonet,Signature,2016,India,Petrol,Truck,Manual,3001,3987581,48629.04,INR
+306,Kia,Seltos,ZXi,2015,India,Diesel,Sedan,Automatic,2934,1765763,21533.7,INR
+307,Kia,Sonet,GT,2016,India,Electric,Truck,CVT,1308,6845361,83480.01,INR
+308,Kia,EV6,Signature,2017,India,Electric,Sedan,Automatic,3202,1682447,20517.65,INR
+309,Kia,Carens,GT,2021,India,Petrol,Truck,Automatic,2210,5311728,64777.17,INR
+310,Kia,EV6,XM,2018,India,Hybrid,Sedan,Manual,2271,1660459,20249.5,INR
+311,Kia,Carens,XM,2016,India,Diesel,Truck,CVT,2742,5642489,68810.84,INR
+312,Kia,Carens,ZXi,2021,India,Petrol,Truck,CVT,3527,5302614,64666.02,INR
+313,Kia,Seltos,ZXi,2019,India,Electric,Coupe,Automatic,1023,1933761,23582.45,INR
+314,Kia,Carens,GT,2023,India,Hybrid,Truck,Automatic,3674,1138097,13879.23,INR
+315,Kia,Sonet,XM,2016,India,Electric,Hatchback,Automatic,1069,3552258,43320.22,INR
+316,Kia,Sonet,Premium,2015,India,Electric,Coupe,Manual,2203,2987647,36434.72,INR
+317,Kia,EV6,GT,2017,India,Diesel,Sedan,Manual,1079,3407156,41550.68,INR
+318,Kia,Sonet,Premium,2015,India,Diesel,SUV,Manual,1044,5312379,64785.11,INR
+319,Kia,Sonet,XM,2021,India,Petrol,SUV,Manual,3432,763848,9315.22,INR
+320,Kia,Carens,ZXi,2019,India,Hybrid,Sedan,CVT,1195,549106,6696.41,INR
+321,Kia,Seltos,Sportz,2017,India,Petrol,Truck,CVT,3896,720755,8789.7,INR
+322,Kia,Carens,Sportz,2021,India,Diesel,Coupe,CVT,2745,5058897,61693.87,INR
+323,Kia,Seltos,ZXi,2023,India,Petrol,SUV,CVT,1585,7004081,85415.62,INR
+324,Kia,EV6,Sportz,2024,India,Electric,Truck,CVT,1294,3636771,44350.87,INR
+325,Kia,Carens,GT,2022,India,Petrol,Coupe,CVT,3186,3386241,41295.62,INR
+326,Kia,Seltos,GT,2017,India,Petrol,Hatchback,CVT,2463,5654697,68959.72,INR
+327,Kia,Seltos,Sportz,2021,India,Hybrid,Truck,Manual,3907,7935823,96778.33,INR
+328,Kia,Carens,GT,2023,India,Diesel,Sedan,CVT,3335,2599775,31704.57,INR
+329,Kia,EV6,GT,2020,India,Petrol,Hatchback,Manual,3527,1268718,15472.17,INR
+330,Kia,Seltos,XM,2015,India,Hybrid,Sedan,CVT,3156,5815879,70925.35,INR
+331,Kia,EV6,GT,2024,India,Diesel,Hatchback,Automatic,1994,4284477,52249.72,INR
+332,Kia,EV6,GT,2019,India,Diesel,Sedan,Automatic,1723,996088,12147.41,INR
+333,Kia,Seltos,GT,2018,India,Petrol,Coupe,CVT,2794,4352531,53079.65,INR
+334,Kia,Sonet,ZXi,2021,India,Petrol,Sedan,CVT,1942,1128302,13759.78,INR
+335,Kia,EV6,GT,2017,India,Petrol,Coupe,Automatic,3578,6526622,79592.95,INR
+336,Kia,Sonet,XM,2023,India,Petrol,Coupe,Automatic,2823,6371484,77701.02,INR
+337,Kia,Seltos,Signature,2015,India,Petrol,Coupe,Automatic,1663,4071046,49646.9,INR
+338,Kia,Seltos,XM,2016,India,Hybrid,Coupe,Manual,2859,1508117,18391.67,INR
+339,Kia,EV6,ZXi,2015,India,Diesel,SUV,CVT,2958,5697748,69484.73,INR
+340,Kia,Carens,XM,2022,India,Petrol,Coupe,Automatic,2970,1905627,23239.35,INR
+341,Kia,Carens,Base,2020,India,Diesel,Truck,CVT,2592,7117484,86798.59,INR
+342,Kia,Carens,Signature,2018,India,Hybrid,Hatchback,CVT,1938,7534242,91881.0,INR
+343,Kia,Sonet,GT,2015,India,Electric,SUV,Manual,3398,1997058,24354.37,INR
+344,Kia,EV6,XM,2016,India,Hybrid,Coupe,Automatic,1926,2183804,26631.76,INR
+345,Kia,Sonet,Signature,2018,India,Petrol,Hatchback,Automatic,2349,7645198,93234.12,INR
+346,Kia,Seltos,ZXi,2015,India,Petrol,Sedan,Manual,1113,1451445,17700.55,INR
+347,Kia,Seltos,Premium,2023,India,Electric,Hatchback,CVT,1504,7954735,97008.96,INR
+348,Kia,Sonet,Base,2016,India,Hybrid,SUV,CVT,2658,6344121,77367.33,INR
+349,Kia,Seltos,Premium,2022,India,Petrol,Truck,Manual,3147,5409492,65969.41,INR
+350,Kia,Carens,Premium,2024,India,Hybrid,SUV,Manual,3033,3457516,42164.83,INR
+351,Tesla,Model X,Premium,2019,USA,Hybrid,Truck,CVT,3304,5228309,63759.87,INR
+352,Tesla,Model X,Base,2015,USA,Petrol,Coupe,Manual,1627,5400828,65863.76,INR
+353,Tesla,Model X,Base,2020,USA,Diesel,SUV,CVT,3397,7128305,86930.55,INR
+354,Tesla,Model Y,GT,2018,USA,Diesel,Truck,Manual,3147,4700463,57322.72,INR
+355,Tesla,Model S,Sportz,2023,USA,Diesel,Truck,CVT,2073,4534913,55303.82,INR
+356,Tesla,Model X,GT,2021,USA,Electric,Truck,Manual,1133,4380237,53417.52,INR
+357,Tesla,Model X,Signature,2020,USA,Diesel,Sedan,CVT,1959,4271390,52090.12,INR
+358,Tesla,Model Y,XM,2015,USA,Diesel,Truck,Automatic,2160,6776312,82637.95,INR
+359,Tesla,Model Y,ZXi,2024,USA,Hybrid,Hatchback,Automatic,3156,2575082,31403.44,INR
+360,Tesla,Model X,XM,2022,USA,Hybrid,Coupe,CVT,2621,3399090,41452.32,INR
+361,Tesla,Model 3,XM,2016,USA,Hybrid,Hatchback,Manual,2529,2003173,24428.94,INR
+362,Tesla,Model 3,ZXi,2016,USA,Hybrid,Coupe,CVT,2125,3526504,43006.15,INR
+363,Tesla,Model Y,Signature,2024,USA,Electric,Hatchback,CVT,3855,5230449,63785.96,INR
+364,Tesla,Model Y,XM,2024,USA,Hybrid,Sedan,Manual,2091,6505745,79338.35,INR
+365,Tesla,Model Y,Sportz,2016,USA,Hybrid,Coupe,CVT,3010,4623778,56387.54,INR
+366,Tesla,Model X,Signature,2020,USA,Diesel,Truck,CVT,1415,3276364,39955.66,INR
+367,Tesla,Model X,Signature,2016,USA,Electric,Hatchback,Automatic,1327,3727482,45457.1,INR
+368,Tesla,Model X,Base,2024,USA,Diesel,SUV,Automatic,1777,8610152,105001.85,INR
+369,Tesla,Model Y,ZXi,2016,USA,Petrol,Coupe,Automatic,1088,7892695,96252.38,INR
+370,Tesla,Model 3,GT,2024,USA,Hybrid,Truck,Automatic,3689,4334703,52862.23,INR
+371,Tesla,Model 3,XM,2023,USA,Hybrid,SUV,Automatic,1142,2212291,26979.16,INR
+372,Tesla,Model Y,GT,2023,USA,Petrol,Truck,Automatic,3525,3322298,40515.83,INR
+373,Tesla,Model 3,Premium,2023,USA,Hybrid,Hatchback,CVT,2280,1529095,18647.5,INR
+374,Tesla,Model Y,Signature,2020,USA,Petrol,Sedan,Automatic,1298,8744897,106645.09,INR
+375,Tesla,Model X,Signature,2023,USA,Diesel,SUV,Manual,3924,4962846,60522.51,INR
+376,Tesla,Model X,Signature,2017,USA,Electric,Hatchback,CVT,1822,6655315,81162.38,INR
+377,Tesla,Model Y,GT,2022,USA,Hybrid,Coupe,CVT,3295,8399592,102434.05,INR
+378,Tesla,Model 3,Premium,2021,USA,Petrol,Hatchback,Manual,3391,4725762,57631.24,INR
+379,Tesla,Model S,Sportz,2016,USA,Hybrid,SUV,Manual,3556,7116866,86791.05,INR
+380,Tesla,Model 3,XM,2022,USA,Petrol,Hatchback,Manual,1389,3500341,42687.09,INR
+381,Tesla,Model 3,Premium,2015,USA,Hybrid,Truck,CVT,1128,4920674,60008.22,INR
+382,Tesla,Model Y,Premium,2019,USA,Hybrid,Coupe,Automatic,1721,3378982,41207.1,INR
+383,Tesla,Model S,Base,2021,USA,Petrol,Hatchback,Automatic,3643,8388763,102301.99,INR
+384,Tesla,Model S,Signature,2016,USA,Hybrid,Truck,CVT,2627,3741052,45622.59,INR
+385,Tesla,Model 3,XM,2024,USA,Hybrid,Truck,Automatic,1443,2872127,35025.94,INR
+386,Tesla,Model 3,Signature,2015,USA,Petrol,Truck,Manual,1965,8951328,109162.54,INR
+387,Tesla,Model Y,Signature,2017,USA,Petrol,Coupe,Automatic,1858,3815129,46525.96,INR
+388,Tesla,Model S,ZXi,2023,USA,Diesel,Sedan,CVT,2246,4833041,58939.52,INR
+389,Tesla,Model X,Signature,2015,USA,Electric,Sedan,Manual,1749,5057442,61676.12,INR
+390,Tesla,Model X,Base,2020,USA,Hybrid,Truck,CVT,1615,2000093,24391.38,INR
+391,Tesla,Model X,ZXi,2023,USA,Diesel,Hatchback,CVT,1267,1778163,21684.91,INR
+392,Tesla,Model Y,Signature,2020,USA,Diesel,Truck,CVT,2393,4607455,56188.48,INR
+393,Tesla,Model X,GT,2019,USA,Hybrid,Coupe,CVT,1086,5043401,61504.89,INR
+394,Tesla,Model Y,Base,2018,USA,Diesel,Coupe,Automatic,3418,8974711,109447.7,INR
+395,Tesla,Model S,Premium,2015,USA,Petrol,Hatchback,Automatic,2244,2676140,32635.85,INR
+396,Tesla,Model X,ZXi,2018,USA,Hybrid,Truck,CVT,3098,2577495,31432.87,INR
+397,Tesla,Model 3,ZXi,2022,USA,Hybrid,Truck,Manual,1232,4755982,57999.78,INR
+398,Tesla,Model 3,Base,2023,USA,Hybrid,Coupe,Automatic,1731,4132708,50398.88,INR
+399,Tesla,Model Y,Sportz,2020,USA,Hybrid,Truck,CVT,3932,8104556,98836.05,INR
+400,Tesla,Model X,Premium,2021,USA,Hybrid,SUV,CVT,1823,7376363,89955.65,INR
+401,Ford,F-150,GT,2019,USA,Diesel,Truck,Automatic,3522,2897877,35339.96,INR
+402,Ford,Mustang,Signature,2020,USA,Petrol,Sedan,CVT,3260,6257995,76317.01,INR
+403,Ford,F-150,Sportz,2015,USA,Electric,SUV,Manual,1187,1711852,20876.24,INR
+404,Ford,F-150,GT,2018,USA,Diesel,Coupe,Manual,2510,2924876,35669.22,INR
+405,Ford,Mustang,Sportz,2022,USA,Petrol,SUV,Automatic,1384,5624072,68586.24,INR
+406,Ford,Mustang,GT,2015,USA,Electric,SUV,Automatic,3292,2640548,32201.8,INR
+407,Ford,F-150,GT,2019,USA,Diesel,Hatchback,Manual,1519,7243730,88338.17,INR
+408,Ford,F-150,Base,2016,USA,Diesel,Hatchback,CVT,2778,6381586,77824.22,INR
+409,Ford,Bronco,Base,2017,USA,Electric,Truck,Automatic,3723,7291972,88926.49,INR
+410,Ford,Explorer,Signature,2017,USA,Electric,SUV,CVT,1167,8001869,97583.77,INR
+411,Ford,F-150,GT,2018,USA,Hybrid,Truck,CVT,3205,7814728,95301.56,INR
+412,Ford,Bronco,Premium,2018,USA,Electric,SUV,Manual,1917,8955038,109207.78,INR
+413,Ford,Explorer,XM,2019,USA,Electric,Hatchback,Manual,1555,1639331,19991.84,INR
+414,Ford,Bronco,Premium,2022,USA,Electric,Hatchback,CVT,3018,7680852,93668.93,INR
+415,Ford,Bronco,Premium,2023,USA,Diesel,Coupe,CVT,1375,2975314,36284.32,INR
+416,Ford,Mustang,Premium,2023,USA,Hybrid,Sedan,CVT,3102,7009955,85487.26,INR
+417,Ford,F-150,Premium,2019,USA,Petrol,Sedan,Automatic,1510,8541844,104168.83,INR
+418,Ford,F-150,XM,2024,USA,Hybrid,Coupe,Manual,2730,5189428,63285.71,INR
+419,Ford,F-150,Signature,2022,USA,Hybrid,Coupe,CVT,1861,8382780,102229.02,INR
+420,Ford,Explorer,GT,2019,USA,Petrol,Sedan,Manual,1091,2505043,30549.3,INR
+421,Ford,Bronco,GT,2023,USA,Diesel,Truck,Automatic,2029,6560441,80005.38,INR
+422,Ford,Bronco,Sportz,2016,USA,Petrol,Coupe,Manual,3019,6583165,80282.5,INR
+423,Ford,Escape,ZXi,2023,USA,Diesel,Hatchback,CVT,2722,3768923,45962.48,INR
+424,Ford,Explorer,GT,2020,USA,Electric,Coupe,CVT,2182,2065453,25188.45,INR
+425,Ford,Escape,Sportz,2023,USA,Petrol,Sedan,Automatic,2906,5773742,70411.49,INR
+426,Ford,Mustang,Signature,2019,USA,Petrol,Coupe,Automatic,1414,4450655,54276.28,INR
+427,Ford,Bronco,Sportz,2022,USA,Diesel,SUV,Manual,1553,5903610,71995.24,INR
+428,Ford,F-150,Premium,2015,USA,Electric,Sedan,CVT,1279,3433090,41866.95,INR
+429,Ford,Bronco,Premium,2015,USA,Hybrid,SUV,Manual,1825,5081519,61969.74,INR
+430,Ford,Explorer,Premium,2019,USA,Electric,Sedan,CVT,2060,2097621,25580.74,INR
+431,Ford,F-150,Signature,2023,USA,Electric,Truck,CVT,1197,6956137,84830.94,INR
+432,Ford,Escape,Sportz,2020,USA,Hybrid,SUV,Automatic,3953,6395734,77996.76,INR
+433,Ford,Mustang,Premium,2016,USA,Diesel,SUV,Manual,3303,6473406,78943.98,INR
+434,Ford,Bronco,XM,2024,USA,Petrol,Hatchback,Automatic,1725,8107922,98877.1,INR
+435,Ford,Explorer,Base,2021,USA,Electric,SUV,Automatic,2890,3722429,45395.48,INR
+436,Ford,F-150,Base,2020,USA,Hybrid,Sedan,Manual,2585,8808661,107422.7,INR
+437,Ford,Mustang,XM,2019,USA,Diesel,Sedan,Automatic,3249,2960450,36103.05,INR
+438,Ford,Escape,GT,2021,USA,Diesel,Hatchback,Manual,3372,7940680,96837.56,INR
+439,Ford,F-150,XM,2017,USA,Electric,Coupe,CVT,3422,8885617,108361.18,INR
+440,Ford,Mustang,GT,2018,USA,Hybrid,SUV,Automatic,2235,2732504,33323.22,INR
+441,Ford,Explorer,Premium,2023,USA,Diesel,Sedan,Manual,3677,3584512,43713.56,INR
+442,Ford,Explorer,Base,2023,USA,Hybrid,Sedan,Manual,2686,8994240,109685.85,INR
+443,Ford,Bronco,Base,2020,USA,Hybrid,Coupe,Manual,3785,8903540,108579.76,INR
+444,Ford,Bronco,Base,2015,USA,Diesel,SUV,CVT,1808,3355071,40915.5,INR
+445,Ford,Escape,ZXi,2018,USA,Petrol,Hatchback,Manual,2092,4703013,57353.82,INR
+446,Ford,Escape,Signature,2015,USA,Hybrid,Sedan,Manual,2626,8870031,108171.11,INR
+447,Ford,Mustang,Sportz,2019,USA,Electric,Hatchback,CVT,3600,8077587,98507.16,INR
+448,Ford,Mustang,ZXi,2022,USA,Hybrid,Hatchback,CVT,2831,2436987,29719.35,INR
+449,Ford,Explorer,ZXi,2024,USA,Diesel,Sedan,Manual,2067,7638284,93149.8,INR
+450,Ford,F-150,Sportz,2020,USA,Petrol,SUV,CVT,2416,4040377,49272.89,INR
+451,Chevrolet,Tahoe,GT,2016,USA,Petrol,Hatchback,Automatic,1240,5308075,64732.62,INR
+452,Chevrolet,Tahoe,XM,2023,USA,Petrol,Truck,CVT,3809,5284452,64444.54,INR
+453,Chevrolet,Tahoe,XM,2023,USA,Electric,SUV,Manual,3842,2947695,35947.5,INR
+454,Chevrolet,Equinox,Sportz,2021,USA,Diesel,Coupe,Manual,2812,4167195,50819.45,INR
+455,Chevrolet,Malibu,ZXi,2019,USA,Electric,Truck,CVT,2509,4159501,50725.62,INR
+456,Chevrolet,Silverado,Signature,2023,USA,Petrol,SUV,Automatic,3310,6940749,84643.28,INR
+457,Chevrolet,Silverado,XM,2017,USA,Electric,SUV,CVT,3796,2700265,32930.06,INR
+458,Chevrolet,Camaro,Base,2024,USA,Electric,Coupe,Automatic,2733,3995732,48728.44,INR
+459,Chevrolet,Equinox,Premium,2018,USA,Electric,Truck,CVT,3424,5231419,63797.79,INR
+460,Chevrolet,Malibu,Premium,2018,USA,Petrol,Hatchback,CVT,1245,6219402,75846.37,INR
+461,Chevrolet,Camaro,XM,2015,USA,Petrol,Truck,Manual,2449,8538546,104128.61,INR
+462,Chevrolet,Malibu,Signature,2024,USA,Hybrid,Sedan,Automatic,2603,5246538,63982.17,INR
+463,Chevrolet,Camaro,ZXi,2016,USA,Petrol,Hatchback,CVT,1009,7598472,92664.29,INR
+464,Chevrolet,Silverado,GT,2023,USA,Hybrid,Coupe,Automatic,2104,6773111,82598.91,INR
+465,Chevrolet,Equinox,Sportz,2023,USA,Electric,Hatchback,CVT,3402,8438324,102906.39,INR
+466,Chevrolet,Tahoe,ZXi,2019,USA,Diesel,Sedan,Manual,3970,6081691,74166.96,INR
+467,Chevrolet,Equinox,Signature,2024,USA,Electric,SUV,CVT,3698,7845404,95675.66,INR
+468,Chevrolet,Silverado,GT,2021,USA,Diesel,Sedan,CVT,3287,3000850,36595.73,INR
+469,Chevrolet,Tahoe,Premium,2023,USA,Petrol,Truck,Automatic,3408,2970268,36222.78,INR
+470,Chevrolet,Camaro,Premium,2024,USA,Electric,Coupe,CVT,2968,1611233,19649.18,INR
+471,Chevrolet,Camaro,Sportz,2024,USA,Petrol,Hatchback,Manual,2654,4229436,51578.49,INR
+472,Chevrolet,Equinox,Signature,2017,USA,Hybrid,Sedan,Manual,1005,3497083,42647.35,INR
+473,Chevrolet,Malibu,Base,2024,USA,Diesel,SUV,Automatic,3857,2348007,28634.23,INR
+474,Chevrolet,Camaro,Signature,2020,USA,Diesel,Sedan,Manual,2431,2665329,32504.01,INR
+475,Chevrolet,Malibu,Sportz,2017,USA,Petrol,Sedan,Automatic,1003,4226932,51547.95,INR
+476,Chevrolet,Tahoe,Premium,2015,USA,Diesel,Coupe,Manual,3043,6668993,81329.18,INR
+477,Chevrolet,Malibu,Premium,2021,USA,Electric,Coupe,Manual,2242,4352937,53084.6,INR
+478,Chevrolet,Tahoe,Sportz,2020,USA,Electric,Truck,CVT,3671,6087582,74238.8,INR
+479,Chevrolet,Camaro,GT,2023,USA,Diesel,Sedan,Manual,1017,3327442,40578.56,INR
+480,Chevrolet,Camaro,Signature,2015,USA,Electric,Hatchback,Automatic,2469,1226809,14961.09,INR
+481,Chevrolet,Camaro,Base,2024,USA,Hybrid,Coupe,Manual,1815,5085478,62018.02,INR
+482,Chevrolet,Silverado,Signature,2021,USA,Hybrid,Hatchback,CVT,3275,3852015,46975.79,INR
+483,Chevrolet,Silverado,Base,2021,USA,Hybrid,Coupe,Manual,3210,8561884,104413.22,INR
+484,Chevrolet,Malibu,GT,2016,USA,Petrol,Truck,CVT,1093,6241461,76115.38,INR
+485,Chevrolet,Camaro,XM,2021,USA,Diesel,Sedan,Automatic,1683,4428141,54001.72,INR
+486,Chevrolet,Silverado,Signature,2019,USA,Electric,Sedan,Manual,3270,5323233,64917.48,INR
+487,Chevrolet,Malibu,Base,2023,USA,Diesel,Coupe,Automatic,1580,1923353,23455.52,INR
+488,Chevrolet,Equinox,Premium,2018,USA,Diesel,Truck,CVT,1594,5817577,70946.06,INR
+489,Chevrolet,Camaro,ZXi,2015,USA,Petrol,Coupe,Manual,1795,6517213,79478.21,INR
+490,Chevrolet,Camaro,Signature,2022,USA,Petrol,SUV,CVT,3496,2816432,34346.73,INR
+491,Chevrolet,Camaro,Premium,2015,USA,Hybrid,Coupe,Manual,3768,2428923,29621.01,INR
+492,Chevrolet,Camaro,XM,2018,USA,Diesel,Hatchback,Manual,1808,3632887,44303.5,INR
+493,Chevrolet,Equinox,Base,2018,USA,Hybrid,Coupe,Manual,1035,1763313,21503.82,INR
+494,Chevrolet,Malibu,Base,2023,USA,Electric,Sedan,Automatic,3591,2062295,25149.94,INR
+495,Chevrolet,Silverado,ZXi,2022,USA,Electric,Coupe,Automatic,3891,3126280,38125.37,INR
+496,Chevrolet,Camaro,XM,2023,USA,Diesel,Hatchback,Manual,3538,6145222,74941.73,INR
+497,Chevrolet,Tahoe,Signature,2019,USA,Hybrid,SUV,Automatic,1060,8787495,107164.57,INR
+498,Chevrolet,Tahoe,Premium,2019,USA,Electric,Truck,Manual,2493,3727466,45456.9,INR
+499,Chevrolet,Malibu,Base,2022,USA,Hybrid,Sedan,Automatic,1755,6826685,83252.26,INR
+500,Chevrolet,Equinox,Base,2016,USA,Diesel,Coupe,CVT,3443,1985395,24212.13,INR
+501,Jeep,Compass,Base,2024,USA,Petrol,Sedan,Automatic,1646,1487327,18138.13,INR
+502,Jeep,Grand Cherokee,Signature,2020,USA,Diesel,SUV,CVT,2565,2581817,31485.57,INR
+503,Jeep,Cherokee,Sportz,2024,USA,Petrol,Truck,Automatic,3049,3732586,45519.34,INR
+504,Jeep,Wrangler,Sportz,2023,USA,Petrol,Sedan,Manual,1568,3363632,41019.9,INR
+505,Jeep,Cherokee,Signature,2017,USA,Hybrid,Truck,CVT,2636,4000283,48783.94,INR
+506,Jeep,Grand Cherokee,XM,2017,USA,Diesel,SUV,Manual,3606,2243421,27358.79,INR
+507,Jeep,Grand Cherokee,GT,2016,USA,Electric,Truck,Manual,2094,5641278,68796.07,INR
+508,Jeep,Wrangler,XM,2016,USA,Petrol,Coupe,CVT,1963,2301224,28063.71,INR
+509,Jeep,Wrangler,XM,2024,USA,Diesel,Truck,CVT,1023,7814723,95301.5,INR
+510,Jeep,Wrangler,Sportz,2023,USA,Hybrid,Hatchback,CVT,3250,6156367,75077.65,INR
+511,Jeep,Cherokee,XM,2022,USA,Electric,Truck,CVT,1009,7977541,97287.09,INR
+512,Jeep,Grand Cherokee,Premium,2017,USA,Electric,Truck,Manual,2791,3652507,44542.77,INR
+513,Jeep,Wrangler,GT,2015,USA,Petrol,Sedan,Automatic,3383,4073228,49673.51,INR
+514,Jeep,Wrangler,Base,2020,USA,Diesel,SUV,Automatic,2094,4570585,55738.84,INR
+515,Jeep,Compass,ZXi,2015,USA,Petrol,SUV,Manual,2469,7758990,94621.83,INR
+516,Jeep,Wrangler,Base,2019,USA,Hybrid,Sedan,Manual,3192,3576710,43618.41,INR
+517,Jeep,Cherokee,Base,2023,USA,Petrol,Coupe,Automatic,1668,8970877,109400.94,INR
+518,Jeep,Grand Cherokee,Base,2019,USA,Hybrid,Sedan,Manual,1079,1631616,19897.76,INR
+519,Jeep,Cherokee,ZXi,2016,USA,Diesel,Sedan,Manual,2636,3621644,44166.39,INR
+520,Jeep,Compass,Base,2016,USA,Petrol,Sedan,CVT,3979,6439291,78527.94,INR
+521,Jeep,Wrangler,Signature,2020,USA,Diesel,Coupe,Manual,2643,8050034,98171.15,INR
+522,Jeep,Grand Cherokee,Base,2015,USA,Electric,SUV,Manual,2495,8061546,98311.54,INR
+523,Jeep,Compass,XM,2015,USA,Petrol,SUV,Automatic,1624,6099756,74387.27,INR
+524,Jeep,Compass,Sportz,2022,USA,Electric,Coupe,Manual,3801,4386397,53492.65,INR
+525,Jeep,Grand Cherokee,GT,2023,USA,Diesel,Hatchback,Manual,1957,8927944,108877.37,INR
+526,Jeep,Grand Cherokee,XM,2016,USA,Petrol,SUV,Automatic,1970,6344873,77376.5,INR
+527,Jeep,Wrangler,ZXi,2015,USA,Hybrid,Coupe,Manual,1336,4203189,51258.4,INR
+528,Jeep,Cherokee,Base,2021,USA,Petrol,Truck,Automatic,3295,4113885,50169.33,INR
+529,Jeep,Grand Cherokee,ZXi,2019,USA,Hybrid,Sedan,Manual,3202,2068006,25219.59,INR
+530,Jeep,Cherokee,Signature,2015,USA,Diesel,Truck,CVT,1259,4849054,59134.8,INR
+531,Jeep,Cherokee,Sportz,2024,USA,Diesel,Hatchback,Manual,3751,3127911,38145.26,INR
+532,Jeep,Grand Cherokee,GT,2016,USA,Diesel,Coupe,Automatic,1400,7622540,92957.8,INR
+533,Jeep,Cherokee,Sportz,2016,USA,Electric,Hatchback,Manual,2983,7173470,87481.34,INR
+534,Jeep,Cherokee,Sportz,2019,USA,Petrol,SUV,Manual,2110,3854097,47001.18,INR
+535,Jeep,Wrangler,ZXi,2022,USA,Hybrid,SUV,Manual,1775,3684485,44932.74,INR
+536,Jeep,Compass,Signature,2024,USA,Diesel,SUV,Manual,2690,3116247,38003.01,INR
+537,Jeep,Wrangler,ZXi,2017,USA,Electric,Sedan,Manual,2563,2725618,33239.24,INR
+538,Jeep,Compass,Sportz,2024,USA,Diesel,Hatchback,CVT,2225,5401368,65870.34,INR
+539,Jeep,Wrangler,ZXi,2019,USA,Electric,Hatchback,Automatic,2326,3333901,40657.33,INR
+540,Jeep,Cherokee,Base,2017,USA,Diesel,Sedan,Automatic,2571,3386193,41295.04,INR
+541,Jeep,Wrangler,GT,2023,USA,Diesel,Truck,Manual,2945,5729705,69874.45,INR
+542,Jeep,Wrangler,Premium,2016,USA,Electric,SUV,CVT,2349,8861764,108070.29,INR
+543,Jeep,Wrangler,Sportz,2024,USA,Electric,Coupe,Manual,2225,7963055,97110.43,INR
+544,Jeep,Cherokee,Sportz,2021,USA,Diesel,SUV,Manual,1321,5095865,62144.7,INR
+545,Jeep,Wrangler,Signature,2019,USA,Hybrid,SUV,CVT,2781,1732872,21132.59,INR
+546,Jeep,Wrangler,Signature,2021,USA,Diesel,Sedan,Automatic,1629,6122018,74658.76,INR
+547,Jeep,Compass,ZXi,2022,USA,Diesel,Truck,CVT,2162,8238204,100465.9,INR
+548,Jeep,Cherokee,XM,2018,USA,Electric,Coupe,Automatic,3682,2924984,35670.54,INR
+549,Jeep,Cherokee,ZXi,2018,USA,Hybrid,Coupe,Automatic,2945,4242521,51738.06,INR
+550,Jeep,Compass,Base,2022,USA,Electric,Coupe,Automatic,3881,4036919,49230.72,INR
+551,Dodge,Durango,Base,2020,USA,Hybrid,Coupe,CVT,3122,5337176,65087.51,INR
+552,Dodge,Charger,Signature,2018,USA,Hybrid,Truck,CVT,2001,4299221,52429.52,INR
+553,Dodge,Challenger,Base,2021,USA,Hybrid,Sedan,Manual,3108,7464464,91030.05,INR
+554,Dodge,Charger,Premium,2023,USA,Petrol,Hatchback,CVT,3677,5182815,63205.06,INR
+555,Dodge,Charger,Signature,2022,USA,Hybrid,Truck,Automatic,2831,2711188,33063.27,INR
+556,Dodge,Durango,Signature,2016,USA,Petrol,Sedan,CVT,1092,1598077,19488.74,INR
+557,Dodge,Charger,XM,2020,USA,Diesel,Truck,Manual,2415,4498007,54853.74,INR
+558,Dodge,Challenger,XM,2015,USA,Petrol,Hatchback,Automatic,1479,6475818,78973.39,INR
+559,Dodge,Charger,ZXi,2017,USA,Petrol,Hatchback,Automatic,1838,5114991,62377.94,INR
+560,Dodge,Charger,Base,2021,USA,Petrol,Sedan,CVT,2737,4752682,57959.54,INR
+561,Dodge,Charger,Premium,2021,USA,Electric,Truck,CVT,2660,8636402,105321.98,INR
+562,Dodge,Charger,Signature,2022,USA,Petrol,Coupe,Manual,2197,8972278,109418.02,INR
+563,Dodge,Challenger,ZXi,2016,USA,Diesel,Hatchback,CVT,3295,7437602,90702.46,INR
+564,Dodge,Charger,XM,2015,USA,Diesel,Hatchback,CVT,3876,5039898,61462.17,INR
+565,Dodge,Durango,XM,2016,USA,Electric,Sedan,Automatic,1220,4324646,52739.59,INR
+566,Dodge,Challenger,Base,2019,USA,Diesel,Coupe,Automatic,2658,5768283,70344.91,INR
+567,Dodge,Durango,Base,2021,USA,Petrol,SUV,CVT,2296,2817922,34364.9,INR
+568,Dodge,Durango,Base,2018,USA,Electric,Sedan,Automatic,2424,3566402,43492.71,INR
+569,Dodge,Durango,Signature,2017,USA,Hybrid,Coupe,Automatic,3531,6981752,85143.32,INR
+570,Dodge,Challenger,ZXi,2017,USA,Petrol,Coupe,Automatic,3268,2933951,35779.89,INR
+571,Dodge,Durango,Premium,2019,USA,Diesel,SUV,Manual,1201,8284363,101028.82,INR
+572,Dodge,Challenger,Signature,2018,USA,Diesel,SUV,Automatic,2657,6311551,76970.13,INR
+573,Dodge,Durango,ZXi,2019,USA,Diesel,Sedan,Manual,2125,8240921,100499.04,INR
+574,Dodge,Challenger,Sportz,2020,USA,Diesel,Coupe,CVT,3589,6426214,78368.46,INR
+575,Dodge,Charger,Premium,2022,USA,Hybrid,Coupe,CVT,3030,1603856,19559.22,INR
+576,Dodge,Charger,Premium,2018,USA,Petrol,Truck,Manual,2150,6449957,78658.01,INR
+577,Dodge,Durango,GT,2023,USA,Hybrid,Coupe,Automatic,1718,2242516,27347.76,INR
+578,Dodge,Charger,Base,2016,USA,Electric,SUV,Manual,1107,8676082,105805.88,INR
+579,Dodge,Durango,XM,2019,USA,Hybrid,Hatchback,CVT,1387,6118582,74616.85,INR
+580,Dodge,Challenger,ZXi,2021,USA,Hybrid,Truck,Manual,2140,4531588,55263.27,INR
+581,Dodge,Challenger,Base,2022,USA,Hybrid,Coupe,Automatic,2507,8278648,100959.12,INR
+582,Dodge,Charger,ZXi,2022,USA,Electric,Hatchback,CVT,1351,2217667,27044.72,INR
+583,Dodge,Challenger,GT,2023,USA,Petrol,Hatchback,Automatic,3151,7241463,88310.52,INR
+584,Dodge,Charger,Signature,2024,USA,Electric,Truck,CVT,3960,4150430,50615.0,INR
+585,Dodge,Challenger,GT,2019,USA,Petrol,SUV,Automatic,2418,6433215,78453.84,INR
+586,Dodge,Charger,Premium,2019,USA,Diesel,Hatchback,Manual,1427,4225220,51527.07,INR
+587,Dodge,Challenger,Premium,2022,USA,Petrol,Hatchback,Manual,2558,3281891,40023.06,INR
+588,Dodge,Challenger,XM,2015,USA,Petrol,Sedan,CVT,3229,4690807,57204.96,INR
+589,Dodge,Charger,Base,2022,USA,Diesel,Coupe,Automatic,1694,6372399,77712.18,INR
+590,Dodge,Durango,XM,2017,USA,Petrol,Coupe,Automatic,1527,5342298,65149.98,INR
+591,Dodge,Durango,Sportz,2023,USA,Electric,Sedan,Manual,1002,1429905,17437.87,INR
+592,Dodge,Challenger,XM,2022,USA,Electric,Coupe,Automatic,1183,6526557,79592.16,INR
+593,Dodge,Challenger,Sportz,2018,USA,Petrol,Truck,Automatic,1233,3519770,42924.02,INR
+594,Dodge,Durango,Premium,2023,USA,Hybrid,Coupe,CVT,1820,6048099,73757.3,INR
+595,Dodge,Charger,ZXi,2016,USA,Petrol,Coupe,Automatic,3850,5822316,71003.85,INR
+596,Dodge,Charger,ZXi,2017,USA,Hybrid,Coupe,CVT,3570,6204960,75670.24,INR
+597,Dodge,Charger,Premium,2018,USA,Diesel,SUV,Automatic,2047,1394421,17005.13,INR
+598,Dodge,Charger,Premium,2023,USA,Hybrid,Coupe,CVT,1209,6417805,78265.91,INR
+599,Dodge,Challenger,Sportz,2015,USA,Electric,Hatchback,Automatic,1588,1790109,21830.6,INR
+600,Dodge,Durango,Premium,2016,USA,Petrol,Truck,CVT,1981,3241939,39535.84,INR
+601,BMW,X3,Sportz,2016,Germany,Electric,Hatchback,Automatic,2855,10781284,131479.07,INR
+602,BMW,5 Series,XM,2020,Germany,Diesel,Hatchback,Manual,2723,5630690,68666.95,INR
+603,BMW,7 Series,ZXi,2023,Germany,Electric,Coupe,CVT,1266,10347810,126192.8,INR
+604,BMW,7 Series,XM,2015,Germany,Diesel,SUV,CVT,2766,9467825,115461.28,INR
+605,BMW,X5,Base,2022,Germany,Petrol,SUV,CVT,1541,6824191,83221.84,INR
+606,BMW,X3,Signature,2019,Germany,Diesel,Hatchback,Manual,1321,11327417,138139.23,INR
+607,BMW,7 Series,Premium,2016,Germany,Petrol,SUV,Manual,3717,5046300,61540.24,INR
+608,BMW,X5,XM,2015,Germany,Diesel,SUV,CVT,1534,5033837,61388.26,INR
+609,BMW,3 Series,GT,2015,Germany,Hybrid,SUV,Manual,1030,9959869,121461.82,INR
+610,BMW,3 Series,XM,2021,Germany,Hybrid,Hatchback,Manual,1759,4132327,50394.23,INR
+611,BMW,7 Series,Sportz,2022,Germany,Petrol,Coupe,Automatic,2344,8982119,109538.04,INR
+612,BMW,X5,GT,2016,Germany,Electric,Truck,Automatic,3483,2673500,32603.66,INR
+613,BMW,3 Series,ZXi,2023,Germany,Hybrid,Truck,CVT,3776,8919040,108768.78,INR
+614,BMW,3 Series,Base,2018,Germany,Diesel,Truck,CVT,3360,6177137,75330.94,INR
+615,BMW,7 Series,GT,2018,Germany,Hybrid,Coupe,Manual,2632,11546688,140813.27,INR
+616,BMW,X5,Signature,2016,Germany,Hybrid,Truck,Manual,1793,5763700,70289.02,INR
+617,BMW,3 Series,ZXi,2018,Germany,Electric,Truck,CVT,2726,10637119,129720.96,INR
+618,BMW,3 Series,GT,2024,Germany,Diesel,Hatchback,Manual,3137,11939753,145606.74,INR
+619,BMW,5 Series,Sportz,2017,Germany,Electric,Truck,CVT,3334,11457655,139727.5,INR
+620,BMW,5 Series,Sportz,2019,Germany,Electric,Truck,Manual,3073,10892431,132834.52,INR
+621,BMW,3 Series,Premium,2017,Germany,Electric,Hatchback,Manual,2693,7211559,87945.84,INR
+622,BMW,7 Series,XM,2024,Germany,Petrol,Sedan,CVT,3354,7292167,88928.87,INR
+623,BMW,X5,ZXi,2021,Germany,Hybrid,Hatchback,Automatic,1039,8012637,97715.09,INR
+624,BMW,5 Series,GT,2020,Germany,Hybrid,Truck,Automatic,2722,5677490,69237.68,INR
+625,BMW,X5,Base,2020,Germany,Hybrid,Hatchback,Automatic,3332,6351305,77454.94,INR
+626,BMW,7 Series,Premium,2021,Germany,Petrol,SUV,CVT,1466,3679876,44876.54,INR
+627,BMW,5 Series,ZXi,2015,Germany,Hybrid,Truck,Manual,1731,6893660,84069.02,INR
+628,BMW,X3,GT,2019,Germany,Petrol,SUV,CVT,2800,7083493,86384.06,INR
+629,BMW,X3,ZXi,2020,Germany,Diesel,Coupe,CVT,1807,11973615,146019.7,INR
+630,BMW,X3,Signature,2020,Germany,Petrol,Hatchback,Automatic,2683,3205243,39088.33,INR
+631,BMW,3 Series,XM,2021,Germany,Diesel,Hatchback,CVT,3528,7179568,87555.71,INR
+632,BMW,3 Series,Premium,2018,Germany,Petrol,Sedan,Automatic,1897,11873589,144799.87,INR
+633,BMW,X5,Sportz,2023,Germany,Hybrid,SUV,Manual,2819,10276941,125328.55,INR
+634,BMW,X5,XM,2022,Germany,Petrol,SUV,Automatic,2988,11500241,140246.84,INR
+635,BMW,3 Series,ZXi,2016,Germany,Diesel,SUV,Manual,3742,9212156,112343.37,INR
+636,BMW,7 Series,XM,2017,Germany,Hybrid,Hatchback,CVT,1142,2953848,36022.54,INR
+637,BMW,5 Series,GT,2024,Germany,Petrol,Sedan,CVT,2277,4933792,60168.2,INR
+638,BMW,X5,Base,2016,Germany,Petrol,Coupe,Automatic,1129,3448715,42057.5,INR
+639,BMW,5 Series,Premium,2018,Germany,Electric,Sedan,CVT,2384,11925682,145435.15,INR
+640,BMW,X5,ZXi,2020,Germany,Hybrid,Coupe,Automatic,1200,5309436,64749.22,INR
+641,BMW,3 Series,Base,2016,Germany,Diesel,Hatchback,Automatic,1561,5196768,63375.22,INR
+642,BMW,X3,XM,2022,Germany,Diesel,Truck,CVT,2784,2878387,35102.28,INR
+643,BMW,X3,Sportz,2020,Germany,Diesel,SUV,Automatic,2723,6058489,73884.01,INR
+644,BMW,7 Series,Sportz,2018,Germany,Diesel,Coupe,CVT,1417,3172541,38689.52,INR
+645,BMW,X5,Signature,2021,Germany,Hybrid,SUV,Manual,1500,4204547,51274.96,INR
+646,BMW,5 Series,Signature,2017,Germany,Hybrid,Hatchback,Manual,3818,4414123,53830.77,INR
+647,BMW,5 Series,XM,2024,Germany,Electric,Sedan,Manual,2294,8532525,104055.18,INR
+648,BMW,3 Series,ZXi,2018,Germany,Diesel,Sedan,Automatic,2284,5345109,65184.26,INR
+649,BMW,3 Series,ZXi,2016,Germany,Hybrid,Truck,Automatic,2924,8470229,103295.48,INR
+650,BMW,3 Series,Base,2018,Germany,Diesel,Sedan,Automatic,1982,11064016,134927.02,INR
+651,Mercedes,S-Class,Base,2020,Germany,Electric,Coupe,Manual,1608,4212272,51369.17,INR
+652,Mercedes,GLA,Base,2021,Germany,Electric,SUV,Automatic,1594,9180619,111958.77,INR
+653,Mercedes,S-Class,ZXi,2017,Germany,Electric,Hatchback,Manual,2730,7638247,93149.35,INR
+654,Mercedes,S-Class,ZXi,2016,Germany,Diesel,Coupe,CVT,1032,11107013,135451.38,INR
+655,Mercedes,GLA,ZXi,2018,Germany,Hybrid,Hatchback,Automatic,2090,4375768,53363.02,INR
+656,Mercedes,E-Class,Premium,2016,Germany,Electric,SUV,Automatic,3655,9924293,121027.96,INR
+657,Mercedes,C-Class,Base,2018,Germany,Petrol,Hatchback,Automatic,1162,10952701,133569.52,INR
+658,Mercedes,GLE,Base,2018,Germany,Hybrid,Coupe,Manual,3229,8341690,101727.93,INR
+659,Mercedes,C-Class,Sportz,2023,Germany,Petrol,Hatchback,Manual,3420,8875702,108240.27,INR
+660,Mercedes,GLE,Signature,2024,Germany,Electric,Truck,Automatic,2716,6330332,77199.17,INR
+661,Mercedes,GLE,Signature,2023,Germany,Diesel,Coupe,CVT,1980,5538121,67538.06,INR
+662,Mercedes,GLE,Sportz,2018,Germany,Petrol,Truck,Manual,2170,10955005,133597.62,INR
+663,Mercedes,C-Class,GT,2019,Germany,Electric,Hatchback,CVT,3566,5125284,62503.46,INR
+664,Mercedes,S-Class,Signature,2018,Germany,Petrol,Sedan,Automatic,1798,2924836,35668.73,INR
+665,Mercedes,E-Class,GT,2024,Germany,Hybrid,SUV,Manual,1782,5468292,66686.49,INR
+666,Mercedes,C-Class,XM,2020,Germany,Diesel,Coupe,Manual,2948,3834742,46765.15,INR
+667,Mercedes,GLA,Signature,2018,Germany,Hybrid,Hatchback,CVT,1128,7279492,88774.29,INR
+668,Mercedes,C-Class,Base,2022,Germany,Hybrid,Truck,Automatic,3135,10215419,124578.28,INR
+669,Mercedes,GLE,Premium,2020,Germany,Hybrid,Sedan,Manual,1530,2563356,31260.44,INR
+670,Mercedes,GLA,GT,2015,Germany,Petrol,SUV,Automatic,3375,5354988,65304.73,INR
+671,Mercedes,E-Class,Premium,2017,Germany,Diesel,Coupe,CVT,3839,7200482,87810.76,INR
+672,Mercedes,S-Class,Sportz,2024,Germany,Petrol,Hatchback,CVT,1664,11759069,143403.28,INR
+673,Mercedes,S-Class,Base,2023,Germany,Diesel,SUV,Automatic,2723,9765218,119088.02,INR
+674,Mercedes,C-Class,XM,2016,Germany,Diesel,Sedan,Manual,2102,6750375,82321.65,INR
+675,Mercedes,GLA,Premium,2024,Germany,Electric,SUV,Manual,3841,8446197,103002.4,INR
+676,Mercedes,C-Class,GT,2022,Germany,Diesel,Sedan,CVT,2577,10539382,128529.05,INR
+677,Mercedes,GLE,ZXi,2021,Germany,Hybrid,Truck,CVT,2135,11600353,141467.72,INR
+678,Mercedes,GLA,GT,2021,Germany,Electric,Hatchback,CVT,2208,11802247,143929.84,INR
+679,Mercedes,C-Class,Premium,2021,Germany,Electric,Sedan,Manual,3721,8045123,98111.26,INR
+680,Mercedes,S-Class,GT,2024,Germany,Diesel,Truck,CVT,3511,3773334,46016.27,INR
+681,Mercedes,GLE,GT,2022,Germany,Petrol,Hatchback,Manual,2954,9061305,110503.72,INR
+682,Mercedes,C-Class,GT,2020,Germany,Petrol,Hatchback,CVT,1640,8095259,98722.67,INR
+683,Mercedes,E-Class,Signature,2018,Germany,Hybrid,SUV,CVT,3548,2993346,36504.22,INR
+684,Mercedes,E-Class,Premium,2023,Germany,Diesel,SUV,CVT,1636,7918476,96566.78,INR
+685,Mercedes,GLA,Signature,2022,Germany,Petrol,Sedan,Manual,3875,6090622,74275.88,INR
+686,Mercedes,GLE,Sportz,2024,Germany,Petrol,Coupe,Manual,3801,2628895,32059.7,INR
+687,Mercedes,E-Class,Signature,2020,Germany,Hybrid,Hatchback,Manual,2539,4475081,54574.16,INR
+688,Mercedes,GLA,GT,2024,Germany,Diesel,SUV,Automatic,2635,4854787,59204.72,INR
+689,Mercedes,S-Class,GT,2017,Germany,Petrol,Hatchback,CVT,1398,5323040,64915.12,INR
+690,Mercedes,GLA,Signature,2019,Germany,Electric,Truck,Automatic,3157,7280983,88792.48,INR
+691,Mercedes,C-Class,Base,2017,Germany,Hybrid,SUV,Automatic,3703,7371635,89897.99,INR
+692,Mercedes,GLE,Premium,2018,Germany,Petrol,Sedan,Manual,2345,3007601,36678.06,INR
+693,Mercedes,S-Class,ZXi,2020,Germany,Hybrid,Sedan,Automatic,3259,4361873,53193.57,INR
+694,Mercedes,C-Class,XM,2022,Germany,Hybrid,Coupe,Manual,1398,5228812,63766.0,INR
+695,Mercedes,GLE,Premium,2020,Germany,Diesel,Truck,Automatic,1986,7950539,96957.79,INR
+696,Mercedes,GLE,Sportz,2020,Germany,Electric,SUV,CVT,3032,11301626,137824.71,INR
+697,Mercedes,C-Class,Base,2021,Germany,Hybrid,Hatchback,CVT,2934,9168126,111806.41,INR
+698,Mercedes,S-Class,Base,2018,Germany,Petrol,Sedan,Manual,3873,10079127,122916.18,INR
+699,Mercedes,GLE,GT,2021,Germany,Petrol,Sedan,Manual,2833,8119574,99019.2,INR
+700,Mercedes,C-Class,Signature,2024,Germany,Diesel,Hatchback,Manual,3423,4586036,55927.27,INR
+701,Volkswagen,Polo,Base,2023,Germany,Petrol,SUV,Manual,2982,9669741,117923.67,INR
+702,Volkswagen,Tiguan,Signature,2017,Germany,Electric,Coupe,Automatic,3149,8690484,105981.51,INR
+703,Volkswagen,Tiguan,ZXi,2015,Germany,Diesel,Sedan,Manual,1274,3734030,45536.95,INR
+704,Volkswagen,Tiguan,Base,2023,Germany,Diesel,Truck,Manual,1192,10082231,122954.04,INR
+705,Volkswagen,Tiguan,Sportz,2022,Germany,Diesel,Hatchback,Manual,1200,9233286,112601.05,INR
+706,Volkswagen,Polo,Signature,2016,Germany,Diesel,Hatchback,Automatic,1403,7895389,96285.23,INR
+707,Volkswagen,Tiguan,Sportz,2019,Germany,Diesel,Truck,Automatic,3528,2564882,31279.05,INR
+708,Volkswagen,Polo,Base,2021,Germany,Diesel,Coupe,Manual,1207,3088461,37664.16,INR
+709,Volkswagen,Passat,Sportz,2023,Germany,Hybrid,SUV,CVT,2133,4470841,54522.45,INR
+710,Volkswagen,Passat,ZXi,2023,Germany,Electric,SUV,Automatic,3571,8947086,109110.8,INR
+711,Volkswagen,Passat,GT,2024,Germany,Electric,Coupe,Manual,3868,8745954,106657.98,INR
+712,Volkswagen,Tiguan,Base,2017,Germany,Petrol,Truck,Automatic,1467,4621555,56360.43,INR
+713,Volkswagen,Tiguan,ZXi,2023,Germany,Diesel,Coupe,CVT,1113,6215248,75795.71,INR
+714,Volkswagen,Golf,GT,2018,Germany,Hybrid,Coupe,CVT,3381,11506821,140327.09,INR
+715,Volkswagen,Tiguan,ZXi,2024,Germany,Electric,Hatchback,CVT,2815,5463252,66625.02,INR
+716,Volkswagen,Tiguan,GT,2016,Germany,Petrol,Truck,Automatic,2578,11647800,142046.34,INR
+717,Volkswagen,Polo,Premium,2024,Germany,Diesel,Coupe,Automatic,2210,6968231,84978.43,INR
+718,Volkswagen,Tiguan,Signature,2021,Germany,Electric,SUV,Automatic,2533,10430043,127195.65,INR
+719,Volkswagen,Tiguan,Sportz,2016,Germany,Hybrid,Sedan,Manual,1833,5140834,62693.1,INR
+720,Volkswagen,Golf,Base,2022,Germany,Hybrid,Coupe,Automatic,2233,4590420,55980.73,INR
+721,Volkswagen,Tiguan,Base,2022,Germany,Petrol,Truck,Manual,2368,9479647,115605.45,INR
+722,Volkswagen,Golf,Signature,2020,Germany,Electric,Sedan,CVT,2691,4934329,60174.74,INR
+723,Volkswagen,Polo,Base,2020,Germany,Hybrid,Coupe,Manual,3072,4344681,52983.91,INR
+724,Volkswagen,Tiguan,XM,2018,Germany,Hybrid,Sedan,CVT,2822,8922637,108812.65,INR
+725,Volkswagen,Tiguan,GT,2018,Germany,Electric,Hatchback,Automatic,3953,11780238,143661.44,INR
+726,Volkswagen,Tiguan,Base,2018,Germany,Diesel,Sedan,Automatic,3510,7445490,90798.66,INR
+727,Volkswagen,Polo,Sportz,2016,Germany,Hybrid,Sedan,CVT,2173,9604254,117125.05,INR
+728,Volkswagen,Tiguan,Signature,2024,Germany,Electric,Hatchback,CVT,3310,11795462,143847.1,INR
+729,Volkswagen,Passat,Sportz,2022,Germany,Electric,SUV,CVT,3346,7363432,89797.95,INR
+730,Volkswagen,Golf,Sportz,2023,Germany,Hybrid,SUV,Manual,3978,8344004,101756.15,INR
+731,Volkswagen,Tiguan,ZXi,2020,Germany,Electric,Coupe,Manual,1837,11098854,135351.88,INR
+732,Volkswagen,Passat,Premium,2021,Germany,Electric,Coupe,Automatic,1883,10536924,128499.07,INR
+733,Volkswagen,Golf,Signature,2019,Germany,Diesel,Sedan,Automatic,1567,5552006,67707.39,INR
+734,Volkswagen,Golf,XM,2017,Germany,Petrol,Truck,Automatic,1427,11238986,137060.8,INR
+735,Volkswagen,Passat,Base,2023,Germany,Hybrid,Sedan,Manual,3684,3699661,45117.82,INR
+736,Volkswagen,Polo,Base,2019,Germany,Hybrid,Truck,CVT,1373,6805114,82989.2,INR
+737,Volkswagen,Polo,ZXi,2022,Germany,Petrol,Sedan,Automatic,2880,5341331,65138.18,INR
+738,Volkswagen,Passat,ZXi,2015,Germany,Hybrid,Truck,Manual,1469,7920399,96590.23,INR
+739,Volkswagen,Tiguan,GT,2021,Germany,Diesel,SUV,CVT,1808,6891515,84042.87,INR
+740,Volkswagen,Golf,GT,2023,Germany,Diesel,Coupe,CVT,2339,9693053,118207.96,INR
+741,Volkswagen,Tiguan,Signature,2024,Germany,Hybrid,Hatchback,Automatic,1280,9904176,120782.63,INR
+742,Volkswagen,Passat,Premium,2022,Germany,Diesel,Truck,Automatic,1198,6961667,84898.38,INR
+743,Volkswagen,Golf,Sportz,2022,Germany,Hybrid,Truck,CVT,2886,4838688,59008.39,INR
+744,Volkswagen,Golf,XM,2017,Germany,Hybrid,Sedan,Automatic,2768,6645258,81039.73,INR
+745,Volkswagen,Passat,Signature,2024,Germany,Diesel,Sedan,Automatic,1511,11726325,143003.96,INR
+746,Volkswagen,Golf,Sportz,2020,Germany,Petrol,Coupe,CVT,3042,2969590,36214.51,INR
+747,Volkswagen,Polo,XM,2016,Germany,Petrol,Sedan,Manual,2133,8378189,102173.04,INR
+748,Volkswagen,Golf,Premium,2023,Germany,Diesel,Truck,Automatic,1948,11372525,138689.33,INR
+749,Volkswagen,Tiguan,Sportz,2019,Germany,Hybrid,Sedan,Automatic,1518,9283377,113211.91,INR
+750,Volkswagen,Golf,GT,2016,Germany,Electric,Truck,Automatic,2503,10934389,133346.21,INR
+751,Audi,A4,Premium,2015,Germany,Diesel,Coupe,Automatic,1674,2910276,35491.17,INR
+752,Audi,Q5,ZXi,2016,Germany,Petrol,Truck,CVT,3840,7821417,95383.13,INR
+753,Audi,Q7,Sportz,2019,Germany,Hybrid,Hatchback,CVT,3913,2538322,30955.15,INR
+754,Audi,Q3,XM,2017,Germany,Diesel,Truck,Automatic,2366,6005208,73234.24,INR
+755,Audi,Q7,ZXi,2015,Germany,Electric,SUV,Automatic,3074,11146092,135927.95,INR
+756,Audi,Q3,Sportz,2018,Germany,Electric,Truck,Automatic,1041,6150696,75008.49,INR
+757,Audi,A4,XM,2018,Germany,Diesel,Coupe,Automatic,2716,10671053,130134.79,INR
+758,Audi,A6,Premium,2021,Germany,Petrol,Coupe,Manual,1368,10050721,122569.77,INR
+759,Audi,A4,Base,2020,Germany,Petrol,Truck,Manual,3919,5838479,71200.96,INR
+760,Audi,A6,Sportz,2017,Germany,Hybrid,SUV,Automatic,3159,4140714,50496.51,INR
+761,Audi,Q5,XM,2016,Germany,Electric,Hatchback,Automatic,3065,9434229,115051.57,INR
+762,Audi,Q5,Base,2020,Germany,Electric,Truck,Manual,1881,9821580,119775.37,INR
+763,Audi,A4,XM,2020,Germany,Diesel,Hatchback,Automatic,1407,8090091,98659.65,INR
+764,Audi,Q3,GT,2022,Germany,Hybrid,Truck,Automatic,1319,10117266,123381.29,INR
+765,Audi,Q3,Premium,2016,Germany,Petrol,Sedan,Manual,3449,5521286,67332.76,INR
+766,Audi,Q5,XM,2015,Germany,Diesel,Hatchback,Automatic,1273,8080096,98537.76,INR
+767,Audi,Q5,ZXi,2017,Germany,Diesel,Truck,Manual,3070,4724289,57613.28,INR
+768,Audi,A6,GT,2021,Germany,Hybrid,SUV,Automatic,3005,5915865,72144.7,INR
+769,Audi,Q5,Signature,2017,Germany,Petrol,SUV,Manual,1498,8949329,109138.16,INR
+770,Audi,Q5,Base,2023,Germany,Petrol,Hatchback,Automatic,1537,3420337,41711.43,INR
+771,Audi,A4,Premium,2018,Germany,Electric,SUV,Manual,2555,4859017,59256.3,INR
+772,Audi,Q5,Signature,2021,Germany,Petrol,Hatchback,Manual,2856,9383375,114431.4,INR
+773,Audi,Q5,Signature,2022,Germany,Petrol,Hatchback,Manual,1767,6569282,80113.2,INR
+774,Audi,A6,ZXi,2018,Germany,Diesel,Hatchback,CVT,3580,7394619,90178.28,INR
+775,Audi,A6,XM,2021,Germany,Diesel,Hatchback,CVT,2522,3542577,43202.16,INR
+776,Audi,Q7,GT,2022,Germany,Petrol,Truck,Automatic,3781,9698269,118271.57,INR
+777,Audi,A6,Sportz,2019,Germany,Hybrid,Coupe,CVT,2143,11657472,142164.29,INR
+778,Audi,Q7,GT,2019,Germany,Petrol,Sedan,Manual,3854,10660761,130009.28,INR
+779,Audi,Q7,Sportz,2024,Germany,Hybrid,Sedan,Manual,1572,9839636,119995.56,INR
+780,Audi,Q5,GT,2021,Germany,Electric,Hatchback,Manual,2804,10278097,125342.65,INR
+781,Audi,A4,Premium,2020,Germany,Diesel,Coupe,Manual,3707,8191794,99899.93,INR
+782,Audi,Q3,XM,2017,Germany,Hybrid,Coupe,Automatic,3138,6456283,78735.16,INR
+783,Audi,Q5,Signature,2020,Germany,Hybrid,Sedan,CVT,2346,8065726,98362.51,INR
+784,Audi,Q5,ZXi,2018,Germany,Diesel,Sedan,Manual,3571,7939078,96818.02,INR
+785,Audi,A6,XM,2016,Germany,Electric,Hatchback,Automatic,3773,6446661,78617.82,INR
+786,Audi,Q7,XM,2021,Germany,Electric,Truck,Manual,1200,2986062,36415.39,INR
+787,Audi,A4,Base,2018,Germany,Electric,Coupe,Automatic,1695,2580197,31465.82,INR
+788,Audi,A4,GT,2022,Germany,Petrol,Sedan,CVT,3369,9324348,113711.56,INR
+789,Audi,Q5,Premium,2017,Germany,Hybrid,Truck,Manual,2432,5597773,68265.52,INR
+790,Audi,A6,Premium,2020,Germany,Electric,Hatchback,Manual,2121,11393368,138943.51,INR
+791,Audi,Q3,GT,2022,Germany,Diesel,Coupe,Automatic,2542,8948970,109133.78,INR
+792,Audi,A4,Base,2019,Germany,Electric,Sedan,Manual,2158,6529596,79629.22,INR
+793,Audi,A4,Sportz,2023,Germany,Petrol,Coupe,Manual,1520,6164255,75173.84,INR
+794,Audi,A4,Sportz,2023,Germany,Diesel,Sedan,Manual,3803,7744799,94448.77,INR
+795,Audi,Q5,XM,2016,Germany,Electric,SUV,Automatic,2528,6348030,77415.0,INR
+796,Audi,A6,Signature,2018,Germany,Hybrid,Hatchback,Manual,1809,3009535,36701.65,INR
+797,Audi,Q3,Sportz,2021,Germany,Petrol,Truck,Automatic,2652,8067889,98388.89,INR
+798,Audi,Q7,Base,2020,Germany,Diesel,Sedan,CVT,2688,10088556,123031.17,INR
+799,Audi,Q3,ZXi,2023,Germany,Diesel,Coupe,CVT,2754,8906501,108615.87,INR
+800,Audi,Q3,Premium,2018,Germany,Diesel,SUV,Manual,3684,10825071,132013.06,INR
+801,Toyota,Yaris,Signature,2016,Japan,Petrol,Sedan,Manual,1719,4945557,60311.67,INR
+802,Toyota,Supra,Premium,2018,Japan,Diesel,Truck,Manual,2049,6428560,78397.07,INR
+803,Toyota,Corolla,Signature,2022,Japan,Electric,Truck,Manual,1032,5228527,63762.52,INR
+804,Toyota,Yaris,GT,2021,Japan,Petrol,SUV,Manual,2881,1979047,24134.72,INR
+805,Toyota,RAV4,Sportz,2016,Japan,Diesel,Truck,Automatic,1400,5270017,64268.5,INR
+806,Toyota,Supra,ZXi,2016,Japan,Diesel,Sedan,Automatic,2910,2376292,28979.17,INR
+807,Toyota,RAV4,XM,2016,Japan,Hybrid,Sedan,Automatic,3466,1266972,15450.88,INR
+808,Toyota,Supra,XM,2019,Japan,Diesel,SUV,CVT,1633,4207813,51314.79,INR
+809,Toyota,Corolla,ZXi,2018,Japan,Hybrid,Sedan,Automatic,3580,1856648,22642.05,INR
+810,Toyota,Corolla,Sportz,2022,Japan,Electric,Hatchback,CVT,1347,6685332,81528.44,INR
+811,Toyota,Corolla,GT,2023,Japan,Electric,SUV,Manual,3979,5433672,66264.29,INR
+812,Toyota,Corolla,GT,2015,Japan,Hybrid,SUV,Automatic,2743,2343213,28575.77,INR
+813,Toyota,RAV4,XM,2022,Japan,Petrol,Coupe,CVT,1880,2125480,25920.49,INR
+814,Toyota,Supra,XM,2020,Japan,Diesel,Hatchback,Manual,2100,5511280,67210.73,INR
+815,Toyota,RAV4,ZXi,2020,Japan,Petrol,Hatchback,Manual,3367,4789264,58405.66,INR
+816,Toyota,Corolla,Premium,2023,Japan,Hybrid,Coupe,CVT,3122,4192844,51132.24,INR
+817,Toyota,Supra,Base,2015,Japan,Diesel,Hatchback,Automatic,1055,3123018,38085.59,INR
+818,Toyota,RAV4,GT,2017,Japan,Diesel,SUV,CVT,3990,3558517,43396.55,INR
+819,Toyota,RAV4,GT,2018,Japan,Electric,Coupe,Manual,3884,5987217,73014.84,INR
+820,Toyota,Yaris,Sportz,2016,Japan,Diesel,Coupe,Automatic,3089,1483564,18092.24,INR
+821,Toyota,Corolla,XM,2023,Japan,Petrol,Sedan,Automatic,3965,3213975,39194.82,INR
+822,Toyota,RAV4,Sportz,2015,Japan,Hybrid,Sedan,CVT,1945,3416407,41663.5,INR
+823,Toyota,Corolla,Premium,2017,Japan,Electric,SUV,CVT,1955,6332644,77227.37,INR
+824,Toyota,RAV4,ZXi,2015,Japan,Hybrid,Sedan,Manual,1458,4391446,53554.22,INR
+825,Toyota,Yaris,Sportz,2019,Japan,Diesel,Hatchback,Automatic,1514,4058306,49491.54,INR
+826,Toyota,Yaris,XM,2017,Japan,Electric,SUV,CVT,1487,5897691,71923.06,INR
+827,Toyota,RAV4,Base,2016,Japan,Hybrid,Sedan,CVT,1330,5345303,65186.62,INR
+828,Toyota,Yaris,Signature,2021,Japan,Electric,Hatchback,CVT,3957,1391196,16965.8,INR
+829,Toyota,RAV4,Premium,2019,Japan,Petrol,Hatchback,CVT,3077,2641009,32207.43,INR
+830,Toyota,Yaris,Premium,2020,Japan,Hybrid,Sedan,CVT,3713,1501123,18306.38,INR
+831,Toyota,Supra,XM,2016,Japan,Electric,Truck,CVT,3440,6503821,79314.89,INR
+832,Toyota,Supra,GT,2019,Japan,Petrol,SUV,CVT,1072,6975892,85071.85,INR
+833,Toyota,Corolla,Sportz,2023,Japan,Diesel,SUV,Manual,1533,2844246,34685.93,INR
+834,Toyota,Corolla,Signature,2021,Japan,Electric,Truck,Automatic,3202,6158303,75101.26,INR
+835,Toyota,Supra,Signature,2016,Japan,Petrol,Sedan,Automatic,1002,6090708,74276.93,INR
+836,Toyota,Corolla,Base,2024,Japan,Petrol,Coupe,Manual,1676,6887743,83996.87,INR
+837,Toyota,Corolla,Signature,2019,Japan,Electric,SUV,Manual,1586,2272432,27712.59,INR
+838,Toyota,Supra,ZXi,2024,Japan,Electric,SUV,Automatic,1247,6141158,74892.17,INR
+839,Toyota,Corolla,XM,2017,Japan,Petrol,Hatchback,Automatic,1627,5387182,65697.34,INR
+840,Toyota,Yaris,ZXi,2024,Japan,Petrol,Hatchback,Manual,3133,6154503,75054.91,INR
+841,Toyota,Corolla,Premium,2018,Japan,Diesel,SUV,Manual,1406,5387925,65706.4,INR
+842,Toyota,Corolla,Base,2021,Japan,Electric,Coupe,Manual,3818,6511540,79409.02,INR
+843,Toyota,Corolla,Base,2021,Japan,Petrol,Truck,Automatic,3167,5083909,61998.89,INR
+844,Toyota,Supra,Base,2022,Japan,Hybrid,Coupe,Manual,1852,1640247,20003.01,INR
+845,Toyota,Corolla,ZXi,2022,Japan,Petrol,Hatchback,Automatic,3325,5474290,66759.63,INR
+846,Toyota,Yaris,GT,2020,Japan,Hybrid,Coupe,CVT,1638,4079402,49748.8,INR
+847,Toyota,RAV4,Premium,2023,Japan,Electric,Sedan,Manual,2552,4667426,56919.83,INR
+848,Toyota,Corolla,Signature,2015,Japan,Petrol,Coupe,CVT,2635,2687558,32775.1,INR
+849,Toyota,Corolla,GT,2023,Japan,Diesel,Truck,CVT,3439,1806929,22035.72,INR
+850,Toyota,Camry,Sportz,2023,Japan,Hybrid,Hatchback,CVT,1997,1953893,23827.96,INR
+851,Nissan,Sentra,ZXi,2020,Japan,Electric,Coupe,Manual,2372,1305081,15915.62,INR
+852,Nissan,Sentra,XM,2016,Japan,Diesel,SUV,CVT,3066,1267178,15453.39,INR
+853,Nissan,Sentra,ZXi,2021,Japan,Electric,Coupe,Automatic,2585,5359377,65358.26,INR
+854,Nissan,GT-R,Signature,2021,Japan,Diesel,Sedan,Automatic,1657,3595017,43841.67,INR
+855,Nissan,Altima,Premium,2024,Japan,Diesel,Sedan,Manual,2533,2117014,25817.24,INR
+856,Nissan,Altima,Base,2024,Japan,Petrol,SUV,Automatic,3242,4651376,56724.1,INR
+857,Nissan,Leaf,GT,2021,Japan,Petrol,Truck,Manual,3866,1303764,15899.56,INR
+858,Nissan,Altima,Base,2018,Japan,Diesel,SUV,CVT,2405,5811066,70866.66,INR
+859,Nissan,Leaf,Sportz,2015,Japan,Electric,SUV,Manual,1177,2414947,29450.57,INR
+860,Nissan,GT-R,Base,2015,Japan,Hybrid,Truck,CVT,1149,1111826,13558.85,INR
+861,Nissan,Sentra,ZXi,2024,Japan,Petrol,Truck,Manual,3807,3688884,44986.39,INR
+862,Nissan,Altima,ZXi,2019,Japan,Electric,SUV,CVT,1927,4263380,51992.44,INR
+863,Nissan,GT-R,GT,2018,Japan,Hybrid,SUV,Manual,2847,4987424,60822.24,INR
+864,Nissan,Leaf,Premium,2024,Japan,Petrol,SUV,Manual,2817,6193808,75534.24,INR
+865,Nissan,Sentra,ZXi,2018,Japan,Diesel,Sedan,Automatic,1382,5303943,64682.23,INR
+866,Nissan,Altima,Premium,2018,Japan,Hybrid,Sedan,CVT,3224,3228186,39368.12,INR
+867,Nissan,Rogue,ZXi,2019,Japan,Electric,Hatchback,CVT,2730,2824088,34440.1,INR
+868,Nissan,Altima,Sportz,2023,Japan,Hybrid,Hatchback,Automatic,3971,5207099,63501.21,INR
+869,Nissan,Sentra,XM,2018,Japan,Petrol,Coupe,CVT,1893,2092868,25522.78,INR
+870,Nissan,Altima,GT,2018,Japan,Diesel,Coupe,CVT,3145,6594471,80420.38,INR
+871,Nissan,Leaf,XM,2017,Japan,Diesel,Coupe,Automatic,3058,2903865,35412.99,INR
+872,Nissan,Leaf,Sportz,2023,Japan,Petrol,Hatchback,Automatic,2112,5692812,69424.54,INR
+873,Nissan,GT-R,GT,2024,Japan,Petrol,Coupe,CVT,2235,3870830,47205.24,INR
+874,Nissan,Altima,Signature,2024,Japan,Diesel,Truck,Automatic,1295,1738136,21196.78,INR
+875,Nissan,Sentra,Signature,2022,Japan,Hybrid,Coupe,Manual,2624,3786507,46176.91,INR
+876,Nissan,Altima,ZXi,2022,Japan,Electric,Truck,Automatic,1760,4586988,55938.88,INR
+877,Nissan,Rogue,XM,2020,Japan,Petrol,Truck,CVT,1494,6265433,76407.72,INR
+878,Nissan,Leaf,Sportz,2021,Japan,Petrol,SUV,Automatic,1802,5114539,62372.43,INR
+879,Nissan,Leaf,Signature,2015,Japan,Electric,Hatchback,Manual,2020,2157689,26313.28,INR
+880,Nissan,Leaf,ZXi,2022,Japan,Hybrid,Sedan,Manual,1373,3293092,40159.66,INR
+881,Nissan,Sentra,XM,2019,Japan,Electric,Hatchback,CVT,2822,6722188,81977.9,INR
+882,Nissan,Leaf,Premium,2022,Japan,Diesel,Coupe,Automatic,2073,5989447,73042.04,INR
+883,Nissan,GT-R,XM,2019,Japan,Diesel,Coupe,CVT,1365,2320553,28299.43,INR
+884,Nissan,Rogue,ZXi,2019,Japan,Petrol,Truck,Manual,2637,5147638,62776.07,INR
+885,Nissan,Sentra,Signature,2023,Japan,Petrol,Hatchback,CVT,1029,5841680,71240.0,INR
+886,Nissan,Rogue,GT,2018,Japan,Hybrid,SUV,Manual,3713,1350628,16471.07,INR
+887,Nissan,Leaf,Signature,2021,Japan,Diesel,Sedan,Manual,2666,5883167,71745.94,INR
+888,Nissan,Altima,Signature,2018,Japan,Petrol,Coupe,Automatic,1648,4078904,49742.73,INR
+889,Nissan,Leaf,Signature,2023,Japan,Electric,Sedan,Automatic,1371,5775289,70430.35,INR
+890,Nissan,Leaf,Premium,2018,Japan,Petrol,Coupe,Manual,2955,5286930,64474.76,INR
+891,Nissan,Sentra,GT,2018,Japan,Diesel,Hatchback,CVT,1384,6677916,81438.0,INR
+892,Nissan,Leaf,ZXi,2022,Japan,Electric,Sedan,Manual,1798,3955617,48239.23,INR
+893,Nissan,Sentra,ZXi,2022,Japan,Petrol,Hatchback,Manual,2228,5936436,72395.56,INR
+894,Nissan,Sentra,XM,2024,Japan,Electric,SUV,Manual,3641,1162921,14181.96,INR
+895,Nissan,Rogue,Signature,2015,Japan,Diesel,Hatchback,Automatic,2931,3406766,41545.93,INR
+896,Nissan,Sentra,Sportz,2016,Japan,Petrol,Sedan,CVT,2123,3887979,47414.38,INR
+897,Nissan,Rogue,Premium,2019,Japan,Petrol,Coupe,Manual,3656,6690231,81588.18,INR
+898,Nissan,GT-R,Sportz,2024,Japan,Hybrid,Coupe,Manual,2683,1209190,14746.22,INR
+899,Nissan,Sentra,XM,2016,Japan,Diesel,Coupe,CVT,3962,2482227,30271.06,INR
+900,Nissan,GT-R,GT,2017,Japan,Hybrid,SUV,Automatic,3061,4610001,56219.52,INR
+901,Mazda,Mazda3,Sportz,2019,Japan,Electric,Truck,CVT,1504,1744885,21279.09,INR
+902,Mazda,CX-5,XM,2021,Japan,Hybrid,Coupe,Manual,3050,2498512,30469.66,INR
+903,Mazda,CX-5,Base,2019,Japan,Electric,Hatchback,Automatic,1491,1104307,13467.16,INR
+904,Mazda,CX-5,Sportz,2024,Japan,Electric,SUV,Manual,1730,1400416,17078.24,INR
+905,Mazda,CX-30,GT,2023,Japan,Petrol,SUV,Automatic,3940,3712725,45277.13,INR
+906,Mazda,Mazda6,GT,2024,Japan,Diesel,SUV,CVT,2880,4213508,51384.24,INR
+907,Mazda,CX-30,Premium,2018,Japan,Petrol,Truck,Automatic,2248,6195378,75553.39,INR
+908,Mazda,Mazda3,Sportz,2018,Japan,Electric,Truck,Automatic,2924,5591195,68185.3,INR
+909,Mazda,Mazda3,Sportz,2015,Japan,Diesel,Hatchback,Automatic,3962,6405023,78110.04,INR
+910,Mazda,CX-30,Signature,2024,Japan,Hybrid,Hatchback,Automatic,3226,1717909,20950.11,INR
+911,Mazda,Mazda3,ZXi,2016,Japan,Petrol,Hatchback,Manual,1318,2740854,33425.05,INR
+912,Mazda,CX-5,Premium,2017,Japan,Diesel,Truck,Automatic,1250,1925123,23477.11,INR
+913,Mazda,Mazda3,Premium,2018,Japan,Petrol,Coupe,Manual,3916,6016342,73370.02,INR
+914,Mazda,Mazda3,XM,2019,Japan,Hybrid,Sedan,Manual,3460,4483670,54678.9,INR
+915,Mazda,CX-30,Sportz,2021,Japan,Hybrid,Hatchback,Manual,1609,4109365,50114.21,INR
+916,Mazda,CX-30,XM,2016,Japan,Petrol,Coupe,Manual,1222,5496538,67030.95,INR
+917,Mazda,Mazda3,Sportz,2018,Japan,Petrol,Hatchback,Manual,1915,5785728,70557.66,INR
+918,Mazda,Mazda3,ZXi,2017,Japan,Petrol,SUV,CVT,2872,3169885,38657.13,INR
+919,Mazda,Mazda3,Sportz,2018,Japan,Hybrid,Sedan,Manual,3991,6429446,78407.88,INR
+920,Mazda,Mazda3,XM,2019,Japan,Diesel,Coupe,CVT,3496,2806870,34230.12,INR
+921,Mazda,CX-30,ZXi,2021,Japan,Hybrid,SUV,CVT,2244,2053972,25048.44,INR
+922,Mazda,Mazda3,XM,2021,Japan,Hybrid,Sedan,Manual,2987,3751919,45755.11,INR
+923,Mazda,Mazda3,GT,2017,Japan,Diesel,Sedan,CVT,1570,1329827,16217.4,INR
+924,Mazda,Mazda6,GT,2019,Japan,Electric,SUV,Manual,3111,3573193,43575.52,INR
+925,Mazda,CX-30,Sportz,2023,Japan,Petrol,Truck,Manual,3921,3013139,36745.6,INR
+926,Mazda,CX-5,GT,2017,Japan,Hybrid,Truck,Manual,3029,1842101,22464.65,INR
+927,Mazda,Mazda3,GT,2024,Japan,Hybrid,Truck,Manual,3991,5069379,61821.7,INR
+928,Mazda,CX-30,ZXi,2019,Japan,Petrol,Coupe,Manual,2599,4340287,52930.33,INR
+929,Mazda,CX-30,Premium,2020,Japan,Diesel,Truck,Automatic,3485,5409623,65971.01,INR
+930,Mazda,CX-30,XM,2023,Japan,Petrol,Coupe,Automatic,3058,3656786,44594.95,INR
+931,Mazda,CX-30,Base,2015,Japan,Diesel,SUV,CVT,1746,1353976,16511.9,INR
+932,Mazda,Mazda3,Sportz,2017,Japan,Hybrid,Sedan,Automatic,3966,1875466,22871.54,INR
+933,Mazda,CX-5,Signature,2023,Japan,Hybrid,Coupe,CVT,2727,6780402,82687.83,INR
+934,Mazda,Mazda3,Signature,2015,Japan,Diesel,Coupe,CVT,1356,6716158,81904.37,INR
+935,Mazda,Mazda6,Base,2023,Japan,Electric,Truck,CVT,1059,5044929,61523.52,INR
+936,Mazda,Mazda3,Base,2021,Japan,Hybrid,Coupe,CVT,3952,1628837,19863.87,INR
+937,Mazda,CX-5,Base,2023,Japan,Diesel,Coupe,Manual,3207,5092831,62107.7,INR
+938,Mazda,CX-30,GT,2017,Japan,Electric,SUV,CVT,3005,1538162,18758.07,INR
+939,Mazda,CX-30,Signature,2015,Japan,Hybrid,Truck,Manual,2226,2214884,27010.78,INR
+940,Mazda,CX-30,GT,2022,Japan,Diesel,Sedan,Manual,3898,3600916,43913.61,INR
+941,Mazda,CX-30,Premium,2018,Japan,Hybrid,SUV,Manual,1001,3793792,46265.76,INR
+942,Mazda,Mazda3,Signature,2022,Japan,Hybrid,Hatchback,Manual,2942,3448577,42055.82,INR
+943,Mazda,Mazda6,Signature,2015,Japan,Electric,Hatchback,Automatic,3787,4451584,54287.61,INR
+944,Mazda,Mazda6,GT,2021,Japan,Electric,Sedan,CVT,1684,6051334,73796.76,INR
+945,Mazda,CX-30,ZXi,2023,Japan,Petrol,Sedan,CVT,1799,5640508,68786.68,INR
+946,Mazda,CX-5,ZXi,2021,Japan,Diesel,SUV,Automatic,1696,1109309,13528.16,INR
+947,Mazda,Mazda3,Signature,2024,Japan,Petrol,SUV,Manual,3301,3270683,39886.38,INR
+948,Mazda,CX-5,ZXi,2022,Japan,Petrol,Sedan,Manual,1380,3702432,45151.61,INR
+949,Mazda,CX-5,GT,2021,Japan,Electric,Coupe,CVT,2850,3620206,44148.85,INR
+950,Mazda,Mazda3,Signature,2024,Japan,Electric,Truck,CVT,2982,3739106,45598.85,INR
+951,Suzuki,Vitara,Base,2022,Japan,Petrol,Hatchback,Automatic,3603,4027635,49117.5,INR
+952,Suzuki,Jimny,Base,2020,Japan,Electric,Sedan,Manual,3894,4182854,51010.41,INR
+953,Suzuki,Ciaz,Base,2022,Japan,Hybrid,Truck,Automatic,2381,3940941,48060.26,INR
+954,Suzuki,Swift,Sportz,2023,Japan,Petrol,Hatchback,Automatic,2944,4881290,59527.93,INR
+955,Suzuki,Vitara,GT,2021,Japan,Hybrid,Sedan,Manual,1253,2589377,31577.77,INR
+956,Suzuki,Ciaz,ZXi,2020,Japan,Petrol,Coupe,CVT,1824,5014469,61152.06,INR
+957,Suzuki,Vitara,GT,2018,Japan,Petrol,Truck,Manual,3686,5078705,61935.43,INR
+958,Suzuki,Ciaz,Premium,2015,Japan,Electric,SUV,Automatic,3343,5232912,63816.0,INR
+959,Suzuki,Swift,Signature,2016,Japan,Diesel,Sedan,Automatic,3810,1518833,18522.35,INR
+960,Suzuki,Jimny,Sportz,2021,Japan,Hybrid,SUV,CVT,3100,6685283,81527.84,INR
+961,Suzuki,Swift,GT,2019,Japan,Electric,Hatchback,CVT,3687,5509367,67187.4,INR
+962,Suzuki,Ciaz,XM,2016,Japan,Diesel,Coupe,CVT,2079,3777926,46072.27,INR
+963,Suzuki,Ciaz,XM,2017,Japan,Hybrid,Truck,CVT,1442,5188555,63275.06,INR
+964,Suzuki,Swift,ZXi,2019,Japan,Diesel,Coupe,CVT,3759,4708360,57419.02,INR
+965,Suzuki,Vitara,Sportz,2015,Japan,Electric,Hatchback,CVT,2122,1608372,19614.29,INR
+966,Suzuki,Ciaz,Premium,2019,Japan,Petrol,SUV,Manual,1284,4875580,59458.29,INR
+967,Suzuki,Vitara,XM,2015,Japan,Petrol,Truck,Manual,1929,1349011,16451.35,INR
+968,Suzuki,Swift,ZXi,2024,Japan,Petrol,SUV,Automatic,3574,2145191,26160.87,INR
+969,Suzuki,Ciaz,ZXi,2016,Japan,Diesel,Coupe,CVT,2673,2523298,30771.93,INR
+970,Suzuki,Vitara,XM,2016,Japan,Electric,Sedan,Manual,3364,4669424,56944.2,INR
+971,Suzuki,Swift,Base,2018,Japan,Diesel,SUV,CVT,1051,2891261,35259.28,INR
+972,Suzuki,Ciaz,XM,2017,Japan,Petrol,Truck,CVT,1766,4770920,58181.95,INR
+973,Suzuki,Jimny,Sportz,2015,Japan,Electric,Hatchback,Automatic,3456,3369284,41088.83,INR
+974,Suzuki,Swift,GT,2024,Japan,Electric,Hatchback,Automatic,3781,6773251,82600.62,INR
+975,Suzuki,Ciaz,GT,2023,Japan,Diesel,Hatchback,Manual,3973,2668555,32543.35,INR
+976,Suzuki,Jimny,Premium,2021,Japan,Hybrid,Hatchback,Automatic,1836,2217611,27044.04,INR
+977,Suzuki,Jimny,Premium,2024,Japan,Diesel,SUV,CVT,2389,3082857,37595.82,INR
+978,Suzuki,Jimny,GT,2024,Japan,Diesel,Sedan,CVT,1939,2692987,32841.3,INR
+979,Suzuki,Ciaz,ZXi,2023,Japan,Diesel,Coupe,CVT,3690,6758983,82426.62,INR
+980,Suzuki,Ciaz,GT,2022,Japan,Electric,Hatchback,Manual,3607,4204787,51277.89,INR
+981,Suzuki,Swift,XM,2016,Japan,Electric,Truck,Automatic,1299,4426490,53981.59,INR
+982,Suzuki,Jimny,GT,2016,Japan,Diesel,SUV,Manual,1847,2698745,32911.52,INR
+983,Suzuki,Vitara,Signature,2024,Japan,Hybrid,Hatchback,Manual,2695,5395631,65800.38,INR
+984,Suzuki,Ciaz,Signature,2022,Japan,Electric,SUV,CVT,2515,3504212,42734.29,INR
+985,Suzuki,Vitara,Base,2021,Japan,Petrol,SUV,Manual,2139,5098712,62179.41,INR
+986,Suzuki,Ciaz,GT,2023,Japan,Petrol,Hatchback,CVT,1893,5934932,72377.22,INR
+987,Suzuki,Swift,XM,2022,Japan,Hybrid,Coupe,CVT,1556,6080526,74152.76,INR
+988,Suzuki,Jimny,Premium,2023,Japan,Petrol,Truck,Manual,1417,6198356,75589.71,INR
+989,Suzuki,Ciaz,GT,2018,Japan,Hybrid,Sedan,Manual,1473,5361308,65381.8,INR
+990,Suzuki,Swift,XM,2015,Japan,Hybrid,Sedan,Automatic,2162,4318599,52665.84,INR
+991,Suzuki,Swift,Sportz,2023,Japan,Petrol,SUV,CVT,3071,4547656,55459.22,INR
+992,Suzuki,Jimny,XM,2017,Japan,Hybrid,Coupe,Manual,2649,2821401,34407.33,INR
+993,Suzuki,Ciaz,Sportz,2024,Japan,Petrol,Sedan,CVT,2306,4875731,59460.13,INR
+994,Suzuki,Vitara,Premium,2016,Japan,Diesel,Sedan,Automatic,1698,3994808,48717.17,INR
+995,Suzuki,Ciaz,ZXi,2018,Japan,Electric,SUV,Manual,2050,3518268,42905.71,INR
+996,Suzuki,Jimny,GT,2018,Japan,Petrol,Truck,CVT,1894,2040980,24890.0,INR
+997,Suzuki,Ciaz,Base,2021,Japan,Hybrid,Coupe,Manual,1339,1695767,20680.09,INR
+998,Suzuki,Ciaz,Signature,2024,Japan,Electric,Coupe,Automatic,2044,5560999,67817.06,INR
+999,Suzuki,Ciaz,Signature,2022,Japan,Diesel,SUV,CVT,2921,1080844,13181.02,INR
+1000,Suzuki,Jimny,XM,2019,Japan,Hybrid,SUV,CVT,2371,5451858,66486.07,INR
+1001,Kia,Stinger,Premium,2024,Others,Hybrid,SUV,Manual,3315,6530316,79638.0,INR
+1002,Kia,Sorento,GT,2016,Others,Diesel,SUV,Automatic,2645,7608665,92788.6,INR
+1003,Kia,Stinger,GT,2018,Others,Electric,Hatchback,Automatic,2838,1870763,22814.18,INR
+1004,Kia,Sportage,Premium,2017,Others,Electric,Hatchback,CVT,3089,2043809,24924.5,INR
+1005,Kia,Stinger,GT,2015,Others,Petrol,Truck,Manual,3923,9362238,114173.63,INR
+1006,Kia,Sportage,GT,2016,Others,Electric,Coupe,Manual,2485,3887583,47409.55,INR
+1007,Kia,Sorento,Base,2016,Others,Diesel,Sedan,CVT,2326,7702134,93928.46,INR
+1008,Kia,Stinger,Signature,2017,Others,Hybrid,Coupe,CVT,1442,4321806,52704.95,INR
+1009,Kia,Sorento,Premium,2022,Others,Petrol,Sedan,Automatic,1182,3105033,37866.26,INR
+1010,Kia,Stinger,Base,2016,Others,Diesel,Hatchback,Automatic,2672,1532434,18688.22,INR
+1011,Kia,Sorento,Base,2018,Others,Petrol,Hatchback,Manual,3507,2225198,27136.56,INR
+1012,Kia,Sportage,Base,2015,Others,Electric,SUV,Manual,1734,7804953,95182.35,INR
+1013,Kia,Stinger,XM,2015,Others,Petrol,Sedan,CVT,1721,5755353,70187.23,INR
+1014,Kia,Sorento,Premium,2015,Others,Hybrid,Truck,Automatic,1128,6602937,80523.62,INR
+1015,Kia,Sorento,ZXi,2017,Others,Petrol,Coupe,Manual,3325,9238330,112662.56,INR
+1016,Kia,Sorento,Sportz,2021,Others,Diesel,Coupe,CVT,1129,6988788,85229.12,INR
+1017,Kia,Sorento,Base,2024,Others,Diesel,Sedan,Manual,1871,9237220,112649.02,INR
+1018,Kia,Sportage,ZXi,2022,Others,Hybrid,Hatchback,Manual,3539,4402318,53686.8,INR
+1019,Kia,Stinger,Premium,2022,Others,Electric,Hatchback,Manual,2164,2874415,35053.84,INR
+1020,Kia,Stinger,Premium,2015,Others,Diesel,SUV,Manual,2087,7662071,93439.89,INR
+1021,Kia,Sportage,GT,2015,Others,Diesel,SUV,Manual,1961,9328121,113757.57,INR
+1022,Kia,Sorento,Sportz,2022,Others,Petrol,Truck,CVT,1258,6345183,77380.28,INR
+1023,Kia,Sportage,XM,2016,Others,Electric,SUV,CVT,1263,5626415,68614.82,INR
+1024,Kia,Stinger,ZXi,2015,Others,Electric,Truck,Automatic,3961,3578999,43646.33,INR
+1025,Kia,Sorento,Base,2020,Others,Petrol,SUV,Manual,2564,1693370,20650.85,INR
+1026,Kia,Sportage,Signature,2019,Others,Hybrid,SUV,Manual,1389,2384402,29078.07,INR
+1027,Kia,Stinger,GT,2022,Others,Petrol,SUV,Manual,3516,9189987,112073.01,INR
+1028,Kia,Stinger,XM,2016,Others,Electric,Sedan,CVT,1221,9995227,121893.01,INR
+1029,Kia,Stinger,Premium,2018,Others,Electric,Coupe,CVT,2805,6450786,78668.12,INR
+1030,Kia,Sportage,Signature,2016,Others,Hybrid,SUV,Automatic,3578,3187864,38876.39,INR
+1031,Kia,Stinger,Premium,2022,Others,Diesel,Coupe,CVT,3809,3263321,39796.6,INR
+1032,Kia,Sorento,GT,2018,Others,Petrol,Truck,Manual,2628,7342193,89538.94,INR
+1033,Kia,Sorento,ZXi,2023,Others,Diesel,Sedan,Manual,2713,6837960,83389.76,INR
+1034,Kia,Sorento,ZXi,2020,Others,Electric,Hatchback,Automatic,1880,5846138,71294.37,INR
+1035,Kia,Sorento,Base,2016,Others,Petrol,Coupe,CVT,1867,3704724,45179.56,INR
+1036,Kia,Sorento,Sportz,2017,Others,Hybrid,Truck,Manual,1131,9601238,117088.27,INR
+1037,Kia,Sorento,Premium,2024,Others,Petrol,SUV,Automatic,1025,2780634,33910.17,INR
+1038,Kia,Sportage,XM,2023,Others,Hybrid,SUV,Manual,3490,4877074,59476.51,INR
+1039,Kia,Stinger,GT,2020,Others,Hybrid,Truck,CVT,1236,7360408,89761.07,INR
+1040,Kia,Sportage,Sportz,2015,Others,Petrol,Sedan,CVT,2210,1771521,21603.91,INR
+1041,Kia,Stinger,GT,2016,Others,Diesel,Truck,CVT,1466,3440257,41954.35,INR
+1042,Kia,Sportage,Base,2018,Others,Petrol,Hatchback,Automatic,1997,2646358,32272.66,INR
+1043,Kia,Stinger,Base,2018,Others,Hybrid,Coupe,Manual,2750,6097426,74358.85,INR
+1044,Kia,Sportage,Signature,2018,Others,Electric,Truck,Automatic,1932,8626178,105197.29,INR
+1045,Kia,Sorento,ZXi,2021,Others,Diesel,SUV,CVT,2115,9031885,110144.94,INR
+1046,Kia,Stinger,Base,2021,Others,Hybrid,Sedan,CVT,3786,1571475,19164.33,INR
+1047,Kia,Stinger,Signature,2016,Others,Diesel,Hatchback,CVT,3282,7645134,93233.34,INR
+1048,Kia,Stinger,Sportz,2018,Others,Diesel,Truck,CVT,3266,1766623,21544.18,INR
+1049,Kia,Stinger,Premium,2023,Others,Petrol,SUV,CVT,1971,5575675,67996.04,INR
+1050,Kia,Sorento,Base,2021,Others,Electric,SUV,Automatic,3174,6471622,78922.22,INR
+1051,Land Rover,Range Rover Evoque,XM,2016,Others,Hybrid,SUV,Manual,3982,9085342,110796.85,INR
+1052,Land Rover,Discovery,Sportz,2017,Others,Hybrid,Truck,CVT,3925,2257866,27534.95,INR
+1053,Land Rover,Discovery,Premium,2018,Others,Hybrid,Truck,Automatic,1719,2782841,33937.09,INR
+1054,Land Rover,Discovery,GT,2022,Others,Petrol,Coupe,CVT,3720,5055859,61656.82,INR
+1055,Land Rover,Defender,GT,2020,Others,Diesel,Sedan,CVT,2304,5727725,69850.3,INR
+1056,Land Rover,Defender,GT,2016,Others,Hybrid,Sedan,Manual,2508,1837318,22406.32,INR
+1057,Land Rover,Defender,Sportz,2019,Others,Petrol,SUV,Automatic,1539,9737110,118745.24,INR
+1058,Land Rover,Defender,ZXi,2016,Others,Hybrid,Sedan,Manual,1076,7201933,87828.45,INR
+1059,Land Rover,Defender,Premium,2019,Others,Hybrid,Hatchback,Manual,3390,3252427,39663.74,INR
+1060,Land Rover,Defender,Signature,2023,Others,Petrol,Truck,Automatic,3246,3435797,41899.96,INR
+1061,Land Rover,Range Rover Evoque,Base,2017,Others,Electric,Sedan,Automatic,1587,7100439,86590.72,INR
+1062,Land Rover,Range Rover Evoque,GT,2021,Others,Hybrid,Hatchback,Manual,3664,9083452,110773.8,INR
+1063,Land Rover,Defender,XM,2020,Others,Diesel,Coupe,CVT,3682,3785121,46160.01,INR
+1064,Land Rover,Discovery,Sportz,2017,Others,Hybrid,SUV,CVT,3667,1805716,22020.93,INR
+1065,Land Rover,Discovery,Premium,2019,Others,Electric,Hatchback,Automatic,3370,4261755,51972.62,INR
+1066,Land Rover,Range Rover Evoque,XM,2022,Others,Electric,Truck,Automatic,3647,7580688,92447.41,INR
+1067,Land Rover,Discovery,Base,2019,Others,Hybrid,Sedan,CVT,2308,3080744,37570.05,INR
+1068,Land Rover,Range Rover Evoque,Sportz,2023,Others,Hybrid,Hatchback,CVT,2961,9609737,117191.91,INR
+1069,Land Rover,Defender,XM,2022,Others,Petrol,Coupe,CVT,3272,4063442,49554.17,INR
+1070,Land Rover,Discovery,XM,2021,Others,Petrol,Truck,CVT,2893,4929535,60116.28,INR
+1071,Land Rover,Discovery,Premium,2020,Others,Hybrid,Sedan,Automatic,3663,4350502,53054.9,INR
+1072,Land Rover,Discovery,Signature,2015,Others,Petrol,SUV,Manual,3176,7165855,87388.48,INR
+1073,Land Rover,Discovery,Base,2022,Others,Electric,Sedan,CVT,3165,3979730,48533.29,INR
+1074,Land Rover,Defender,Sportz,2018,Others,Hybrid,Sedan,CVT,3346,8428521,102786.84,INR
+1075,Land Rover,Discovery,ZXi,2017,Others,Petrol,Sedan,CVT,3796,3119269,38039.87,INR
+1076,Land Rover,Defender,Sportz,2021,Others,Diesel,Coupe,CVT,1123,7821199,95380.48,INR
+1077,Land Rover,Defender,ZXi,2021,Others,Petrol,Hatchback,Manual,3301,4597770,56070.37,INR
+1078,Land Rover,Range Rover Evoque,XM,2024,Others,Hybrid,Truck,CVT,2340,6726084,82025.41,INR
+1079,Land Rover,Range Rover Evoque,GT,2022,Others,Petrol,Hatchback,Manual,1096,6849607,83531.79,INR
+1080,Land Rover,Discovery,ZXi,2019,Others,Hybrid,SUV,CVT,3206,7070934,86230.9,INR
+1081,Land Rover,Defender,GT,2018,Others,Electric,SUV,CVT,1946,8181023,99768.57,INR
+1082,Land Rover,Discovery,Signature,2020,Others,Petrol,SUV,CVT,1276,6039179,73648.52,INR
+1083,Land Rover,Discovery,Sportz,2021,Others,Hybrid,Coupe,Manual,2488,7113592,86751.12,INR
+1084,Land Rover,Discovery,GT,2020,Others,Diesel,Truck,CVT,3841,8803882,107364.41,INR
+1085,Land Rover,Discovery,Sportz,2015,Others,Hybrid,Truck,Manual,3276,8960072,109269.17,INR
+1086,Land Rover,Defender,XM,2019,Others,Diesel,Coupe,Automatic,3482,2829702,34508.56,INR
+1087,Land Rover,Range Rover Evoque,ZXi,2020,Others,Electric,Truck,Automatic,1627,5020424,61224.68,INR
+1088,Land Rover,Range Rover Evoque,Signature,2023,Others,Electric,Truck,Automatic,3731,7054697,86032.89,INR
+1089,Land Rover,Defender,XM,2021,Others,Petrol,Hatchback,Automatic,3495,4912588,59909.61,INR
+1090,Land Rover,Discovery,XM,2016,Others,Hybrid,SUV,Manual,3633,6461641,78800.5,INR
+1091,Land Rover,Range Rover Evoque,Signature,2018,Others,Electric,Coupe,CVT,3006,7619910,92925.73,INR
+1092,Land Rover,Defender,XM,2022,Others,Electric,Hatchback,Manual,1525,6580732,80252.83,INR
+1093,Land Rover,Range Rover Evoque,Signature,2020,Others,Petrol,Truck,Manual,2428,9868206,120343.98,INR
+1094,Land Rover,Range Rover Evoque,ZXi,2023,Others,Diesel,Hatchback,Manual,1607,3871531,47213.79,INR
+1095,Land Rover,Defender,Signature,2017,Others,Petrol,Coupe,CVT,3451,6484326,79077.15,INR
+1096,Land Rover,Defender,ZXi,2018,Others,Petrol,Sedan,Manual,2819,5651822,68924.66,INR
+1097,Land Rover,Discovery,ZXi,2018,Others,Diesel,Hatchback,CVT,1056,7734352,94321.37,INR
+1098,Land Rover,Range Rover Evoque,XM,2023,Others,Diesel,SUV,Manual,1164,4657393,56797.48,INR
+1099,Land Rover,Defender,ZXi,2016,Others,Electric,SUV,Manual,3119,5545355,67626.28,INR
+1100,Land Rover,Range Rover Evoque,Signature,2016,Others,Hybrid,SUV,Manual,3637,4271302,52089.05,INR
+1101,BYD,Han,Sportz,2018,Others,Electric,Coupe,Automatic,2893,4319636,52678.49,INR
+1102,BYD,Tang,Premium,2022,Others,Electric,SUV,CVT,3594,8282805,101009.82,INR
+1103,BYD,Seal,Sportz,2022,Others,Diesel,Hatchback,Automatic,3910,9036805,110204.94,INR
+1104,BYD,Han,Premium,2023,Others,Diesel,SUV,CVT,1513,6578655,80227.5,INR
+1105,BYD,Atto 3,XM,2022,Others,Petrol,SUV,CVT,2706,2367523,28872.23,INR
+1106,BYD,Seal,Sportz,2017,Others,Hybrid,Sedan,CVT,1959,6068395,74004.82,INR
+1107,BYD,Han,Base,2020,Others,Petrol,Hatchback,Manual,2978,7937027,96793.01,INR
+1108,BYD,Seal,Sportz,2016,Others,Petrol,Coupe,Automatic,2496,2555489,31164.5,INR
+1109,BYD,Tang,Premium,2024,Others,Electric,Coupe,Manual,1386,9985539,121774.87,INR
+1110,BYD,Han,ZXi,2017,Others,Electric,Hatchback,Automatic,1361,2852338,34784.61,INR
+1111,BYD,Han,Premium,2022,Others,Petrol,Coupe,CVT,3846,5073838,61876.07,INR
+1112,BYD,Seal,XM,2016,Others,Petrol,Sedan,CVT,2767,5885366,71772.76,INR
+1113,BYD,Atto 3,GT,2024,Others,Electric,Hatchback,Manual,3962,9041515,110262.38,INR
+1114,BYD,Seal,GT,2016,Others,Petrol,SUV,CVT,3007,6637165,80941.04,INR
+1115,BYD,Atto 3,Premium,2017,Others,Hybrid,Hatchback,Manual,2038,6760319,82442.91,INR
+1116,BYD,Tang,GT,2018,Others,Electric,SUV,Manual,2878,1933025,23573.48,INR
+1117,BYD,Tang,ZXi,2020,Others,Hybrid,Hatchback,Automatic,2311,6475509,78969.62,INR
+1118,BYD,Atto 3,Premium,2024,Others,Petrol,Coupe,Automatic,3281,2480455,30249.45,INR
+1119,BYD,Tang,ZXi,2015,Others,Electric,Hatchback,Manual,2056,8312666,101373.98,INR
+1120,BYD,Tang,Sportz,2017,Others,Diesel,Hatchback,Automatic,2215,3166168,38611.8,INR
+1121,BYD,Han,Premium,2017,Others,Petrol,Truck,Manual,2405,2090564,25494.68,INR
+1122,BYD,Seal,Base,2022,Others,Electric,Coupe,CVT,1325,3526297,43003.62,INR
+1123,BYD,Tang,XM,2023,Others,Hybrid,Sedan,Automatic,1642,7830319,95491.7,INR
+1124,BYD,Seal,ZXi,2022,Others,Petrol,Truck,Automatic,2258,3970213,48417.23,INR
+1125,BYD,Tang,Premium,2019,Others,Petrol,Hatchback,Manual,1623,2528819,30839.26,INR
+1126,BYD,Han,Base,2019,Others,Electric,Coupe,Manual,2107,9890610,120617.2,INR
+1127,BYD,Atto 3,Base,2015,Others,Hybrid,Truck,Automatic,1924,2278976,27792.39,INR
+1128,BYD,Atto 3,GT,2023,Others,Petrol,Sedan,Automatic,2696,5479569,66824.01,INR
+1129,BYD,Seal,XM,2020,Others,Petrol,Truck,CVT,1277,2460359,30004.38,INR
+1130,BYD,Tang,Base,2021,Others,Electric,Truck,Automatic,2310,1710831,20863.79,INR
+1131,BYD,Atto 3,Signature,2016,Others,Diesel,Truck,CVT,3861,9064919,110547.79,INR
+1132,BYD,Atto 3,GT,2016,Others,Diesel,Hatchback,Automatic,3307,4367257,53259.23,INR
+1133,BYD,Han,GT,2023,Others,Petrol,Hatchback,Manual,1617,7954656,97008.0,INR
+1134,BYD,Tang,Base,2023,Others,Electric,Truck,Automatic,3333,7106785,86668.11,INR
+1135,BYD,Atto 3,GT,2019,Others,Hybrid,SUV,CVT,1253,3297930,40218.66,INR
+1136,BYD,Tang,Signature,2017,Others,Electric,Truck,CVT,2147,9706668,118374.0,INR
+1137,BYD,Han,Premium,2023,Others,Petrol,Coupe,Automatic,2804,2959722,36094.17,INR
+1138,BYD,Han,Sportz,2022,Others,Electric,SUV,CVT,2013,9648670,117666.71,INR
+1139,BYD,Atto 3,Base,2017,Others,Diesel,Truck,Automatic,1708,2443261,29795.87,INR
+1140,BYD,Han,Premium,2021,Others,Hybrid,SUV,Automatic,2020,6186294,75442.61,INR
+1141,BYD,Tang,XM,2015,Others,Electric,SUV,Manual,2386,7863915,95901.4,INR
+1142,BYD,Han,Premium,2017,Others,Petrol,Sedan,Manual,1510,3637754,44362.85,INR
+1143,BYD,Han,Premium,2019,Others,Hybrid,Coupe,CVT,1981,8476939,103377.3,INR
+1144,BYD,Han,Signature,2023,Others,Diesel,SUV,CVT,1895,6705227,81771.06,INR
+1145,BYD,Seal,ZXi,2018,Others,Petrol,Sedan,CVT,3461,6702761,81740.99,INR
+1146,BYD,Seal,XM,2023,Others,Electric,SUV,Manual,2630,4647387,56675.45,INR
+1147,BYD,Seal,Signature,2022,Others,Electric,SUV,Manual,1288,2827097,34476.79,INR
+1148,BYD,Han,Base,2020,Others,Diesel,Hatchback,Automatic,3144,4971768,60631.32,INR
+1149,BYD,Tang,ZXi,2022,Others,Petrol,Truck,CVT,3938,3210148,39148.15,INR
+1150,BYD,Seal,Base,2019,Others,Diesel,Coupe,CVT,1230,1943399,23699.99,INR

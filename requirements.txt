@@ -1,0 +1,29 @@
+# Core Deep Learning Libraries
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# Data & Computation
+pandas>=2.0.0
+numpy>=1.25.0
+
+# Image Processing
+Pillow>=10.0.0
+opencv-python>=4.8.0
+
+# Utility & Display
+tqdm>=4.66.0
+matplotlib>=3.7.0
+
+# File I/O & JSON
+requests>=2.31.0
+
+# Optional - For Random Sampling, CSV Operations
+python-dotenv>=1.0.0
+
+# (Optional) For Model Explainability (if you add Grad-CAM later)
+grad-cam>=1.4.8
+
+# (Optional) For Deployment (if you re-enable API later)
+fastapi>=0.110.0
+uvicorn>=0.29.0

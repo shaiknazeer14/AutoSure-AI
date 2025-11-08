@@ -1,0 +1,11 @@
+image_name,make,model,year,country,damage_type,severity,market_price,repair_cost,repair_percentage
+image_name,make,model,year,country,damage_type,severity,market_price,repair_cost,repair_percentage
+car4.JPEG,hYUNDAI,i20,2006,india,Normal,Minor,800000,120000.0,0.15
+car4.JPEG,hYUNDAI,i20,2006,india,Normal,Minor,800000,120000.0,0.15
+car1.JPEG,Infiniti,Exseries,2008,california,Rear Breakage,Severity,800000,120000.0,0.15
+car1.JPEG,Infiniti,Exseries,2008,california,Rear Breakage,Severity,800000,120000.0,0.15
+car1.JPEG,hyundai,i20,2006,Indiia,Rear Breakage,Severity,800000,120000.0,0.15
+image_name,make,model,year,country,damage_type,severity,market_price,repair_cost,repair_percentage
+car1.JPEG,Maruti,i20,2006,India,Rear Breakage,Severity,800000,120000.0,0.15
+image_name,make,model,year,country,damage_type,severity,market_price,repair_cost,repair_percentage
+car1.JPEG,Hyundai,i20,2006,india,Rear Breakage,Severity,800000,120000.0,0.15

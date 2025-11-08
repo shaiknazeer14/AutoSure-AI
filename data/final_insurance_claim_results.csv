@@ -1,0 +1,18 @@
+make,model,year,country,company,damage_type,severity,repair_cost,coverage_type,coverage_percentage,severity_multiplier,deductible,insurance_payout
+make,model,year,country,,damage_type,severity,,,,,,
+hYUNDAI,i20,2006,india,,Normal,Minor,120000.0,,,,,
+hYUNDAI,i20,2006,india,,Normal,Minor,120000.0,,,,,
+Infiniti,Exseries,2008,california,,Rear Breakage,Severity,120000.0,,,,,
+Infiniti,Exseries,2008,california,,Rear Breakage,Severity,120000.0,,,,,
+hyundai,i20,2006,Indiia,,Rear Breakage,Severity,120000.0,,,,,
+make,model,year,country,,damage_type,severity,,,,,,
+Maruti,i20,2006,India,HDFC Ergo,Rear Breakage,Severity,120000.0,Comprehensive,0.0085,1.94,5000.0,197880.0
+Maruti,i20,2006,India,ICICI Lombard,Rear Breakage,Severity,120000.0,Comprehensive,0.009000000000000001,2.98,7000.0,321840.0
+Maruti,i20,2006,India,Bajaj Allianz,Rear Breakage,Severity,120000.0,Third-Party,0.006999999999999999,1.4,3000.0,117600.0
+Maruti,i20,2006,India,Tata AIG,Rear Breakage,Severity,120000.0,Comprehensive,0.0088,3.31,6000.0,349536.0
+Maruti,i20,2006,India,Reliance General,Rear Breakage,Severity,120000.0,Zero Depreciation,0.0095,4.3,4000.0,490200.0
+Maruti,i20,2006,India,New India Assurance,Rear Breakage,Severity,120000.0,Comprehensive,0.008,2.49,5000.0,239040.0
+Maruti,i20,2006,India,Oriental Insurance,Rear Breakage,Severity,120000.0,Third-Party,0.0075,1.73,3500.0,155700.0
+Maruti,i20,2006,India,SBI General,Rear Breakage,Severity,120000.0,Comprehensive,0.0092,3.46,6500.0,381984.0
+Maruti,i20,2006,India,Go Digit,Rear Breakage,Severity,120000.0,Zero Depreciation,0.0096,4.75,4000.0,547200.0
+Maruti,i20,2006,India,United India,Rear Breakage,Severity,120000.0,Comprehensive,0.0083,2.4,5500.0,239040.0
